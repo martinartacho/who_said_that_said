@@ -1,0 +1,31 @@
+{
+  "@@locale": "ca",
+  "appTitle": "Qui Va Dir Això?",
+  "@appTitle": {
+    "description": "A game to guess who said what from TV series"
+  },
+  "selectSeries": "Selecciona 2-3 sèries per jugar",
+  "loading": "Carregant...",
+  "settings": "Configuració",
+  "language": "Idioma",
+  "spanish": "Espanyol",
+  "english": "Anglès",
+  "catalan": "Català",
+  "maxSeriesSelected": "Màxim 3 sèries seleccionades",
+  "continueToSettings": "Continuar a Configuració",
+  "back": "Enrere",
+  "startGame": "Començar Joc!",
+  "gameMode": "Modalitat",
+  "individual": "Individual",
+  "group": "Grup (2-4)",
+  "players": "Jugadors",
+  "addPlayer": "+ Afegir jugador",
+  "difficulty": "Dificultat",
+  "easy": "Fàcil",
+  "normal": "Normal",
+  "hard": "Difícil",
+  "timer": "Cronòmetre",
+  "noTime": "Sense temps",
+  "questions": "Nombre de preguntes",
+  "noLimit": "Sense límit"
+}

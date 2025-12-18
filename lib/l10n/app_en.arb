@@ -1,0 +1,31 @@
+{
+  "@@locale": "en",
+  "appTitle": "Who Said That?",
+  "@appTitle": {
+    "description": "A game to guess who said what from TV series"
+  },
+  "selectSeries": "Select 2-3 series to play",
+  "loading": "Loading...",
+  "settings": "Settings",
+  "language": "Language",
+  "spanish": "Spanish",
+  "english": "English",
+  "catalan": "Catalan",
+  "maxSeriesSelected": "Maximum 3 series selected",
+  "continueToSettings": "Continue to Settings",
+  "back": "Back",
+  "startGame": "Start Game!",
+  "gameMode": "Game Mode",
+  "individual": "Individual",
+  "group": "Group (2-4)",
+  "players": "Players",
+  "addPlayer": "+ Add Player",
+  "difficulty": "Difficulty",
+  "easy": "Easy",
+  "normal": "Normal",
+  "hard": "Hard",
+  "timer": "Timer",
+  "noTime": "No time",
+  "questions": "Number of questions",
+  "noLimit": "No limit"
+}

@@ -1,0 +1,30 @@
+name: who_said_that
+description: A game to guess who said what from TV series
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+  provider: ^6.0.5
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  flutter_gen_runner: ^5.3.2
+  build_runner: ^2.4.6
+
+flutter:
+  generate: true  
+  uses-material-design: true
+  
+  assets:
+    - assets/data/quotes.json 

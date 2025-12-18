@@ -1,0 +1,31 @@
+{
+  "@@locale": "es",
+  "appTitle": "¿Quién Dijo Eso?",
+  "@appTitle": {
+    "description": "A game to guess who said what from TV series"
+  },
+  "selectSeries": "Selecciona 2-3 series para jugar",
+  "loading": "Cargando...",
+  "settings": "Configuración",
+  "language": "Idioma",
+  "spanish": "Español",
+  "english": "Inglés",
+  "catalan": "Catalán",
+  "maxSeriesSelected": "Máximo 3 series seleccionadas",
+  "continueToSettings": "Continuar a Configuración",
+  "back": "Atrás",
+  "startGame": "¡Comenzar Juego!",
+  "gameMode": "Modalidad",
+  "individual": "Individual",
+  "group": "Grupo (2-4)",
+  "players": "Jugadores",
+  "addPlayer": "+ Añadir jugador",
+  "difficulty": "Dificultad",
+  "easy": "Fácil",
+  "normal": "Normal",
+  "hard": "Difícil",
+  "timer": "Cronómetro",
+  "noTime": "Sin tiempo",
+  "questions": "Número de preguntas",
+  "noLimit": "Sin límite"
+}

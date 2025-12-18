@@ -1,0 +1,106 @@
+{
+  "quotes": [
+    {
+      "id": 1,
+      "text": "I'm not superstitious, but I am a little stitious.",
+      "correctSeries": "The Office",
+      "options": ["The Office", "Parks and Recreation", "Brooklyn 99", "Friends"],
+      "season": 7,
+      "episode": 9,
+      "character": "Michael Scott"
+    },
+    {
+      "id": 2,
+      "text": "Would I rather be feared or loved? Easy. Both. I want people to be afraid of how much they love me.",
+      "correctSeries": "The Office",
+      "options": ["The Office", "Succession", "Mad Men", "The Good Place"],
+      "season": 2,
+      "episode": 6,
+      "character": "Michael Scott"
+    },
+    {
+      "id": 3,
+      "text": "Sometimes I'll start a sentence and I don't even know where it's going. I just hope I find it along the way.",
+      "correctSeries": "The Office",
+      "options": ["The Office", "Parks and Recreation", "Fleabag", "Derry Girls"],
+      "season": 5,
+      "episode": 14,
+      "character": "Michael Scott"
+    },
+    {
+      "id": 4,
+      "text": "I am running away from my responsibilities. And it feels good.",
+      "correctSeries": "The Office",
+      "options": ["The Office", "Friends", "The Marvelous Mrs. Maisel", "Futurama"],
+      "season": 4,
+      "episode": 1,
+      "character": "Michael Scott"
+    },
+    {
+      "id": 5,
+      "text": "You miss 100% of the shots you don't take. - Wayne Gretzky",
+      "correctSeries": "The Office",
+      "options": ["The Office", "Ted Lasso", "Brooklyn 99", "The Good Place"],
+      "season": 5,
+      "episode": 23,
+      "character": "Michael Scott"
+    },
+    {
+      "id": 6,
+      "text": "How you doin'?",
+      "correctSeries": "Friends",
+      "options": ["Friends", "How I Met Your Mother", "The Office", "Seinfeld"],
+      "season": 4,
+      "episode": 1,
+      "character": "Joey Tribbiani"
+    },
+    {
+      "id": 7,
+      "text": "We were on a break!",
+      "correctSeries": "Friends",
+      "options": ["Friends", "The Big Bang Theory", "How I Met Your Mother", "New Girl"],
+      "season": 3,
+      "episode": 15,
+      "character": "Ross Geller"
+    },
+    {
+      "id": 8,
+      "text": "Could I BE wearing any more clothes?",
+      "correctSeries": "Friends",
+      "options": ["Friends", "The Office", "Brooklyn 99", "Parks and Recreation"],
+      "season": 3,
+      "episode": 6,
+      "character": "Chandler Bing"
+    },
+    {
+      "id": 9,
+      "text": "Pivot! Pivot! Pivot!",
+      "correctSeries": "Friends",
+      "options": ["Friends", "The Office", "Brooklyn 99", "Seinfeld"],
+      "season": 5,
+      "episode": 16,
+      "character": "Ross Geller"
+    },
+    {
+      "id": 10,
+      "text": "They don't know that we know they know we know.",
+      "correctSeries": "Friends",
+      "options": ["Friends", "The Office", "Parks and Recreation", "Arrested Development"],
+      "season": 5,
+      "episode": 14,
+      "character": "Phoebe Buffay"
+    }
+  ],
+  "series": [
+    {
+      "name": "The Office",
+      "totalQuotes": 5,
+      "characters": ["Michael Scott", "Dwight Schrute", "Jim Halpert", "Pam Beesly"]
+    },
+    {
+      "name": "Friends",
+      "totalQuotes": 5,
+      "characters": ["Joey Tribbiani", "Ross Geller", "Chandler Bing", "Phoebe Buffay"]
+    }
+  ]
+}
