@@ -4,6 +4,7 @@ import 'config_screen.dart';
 import '../services/quote_service.dart';
 import '../providers/locale_provider.dart';
 import 'history_screen.dart';
+import 'about_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -111,6 +112,16 @@ class _HomeScreenState extends State<HomeScreen> {
         title: Text(_getText('appTitle', context)),
         actions: [
           IconButton(
+            icon: const Icon(Icons.info_outline), // Icono de información
+            onPressed: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (context) => const AboutScreen()),
+              );
+            },
+            tooltip: 'About', // Cambia tooltip
+          ),
+          IconButton(
             icon: const Icon(Icons.history),
             onPressed: () {
               Navigator.push(
@@ -162,8 +173,10 @@ class _HomeScreenState extends State<HomeScreen> {
                   final isSelected = selectedSeries.contains(series);
 
                   return Card(
-                    margin:
-                        const EdgeInsets.symmetric(horizontal: 16, vertical: 4),
+                    margin: const EdgeInsets.symmetric(
+                      horizontal: 16,
+                      vertical: 4,
+                    ),
                     color: isSelected ? Colors.blue[100] : null,
                     child: ListTile(
                       title: Text(series),
@@ -174,7 +187,7 @@ class _HomeScreenState extends State<HomeScreen> {
                         setState(() {
                           if (isSelected) {
                             selectedSeries.remove(series);
-                          } else if (selectedSeries.length < 3) {
+                          } else if (selectedSeries.length < 4) {
                             selectedSeries.add(series);
                           } else {
                             ScaffoldMessenger.of(context).showSnackBar(
@@ -192,7 +205,7 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
           Padding(
             padding: const EdgeInsets.all(16.0),
-            child: ElevatedButton(
+            child: ElevatedButton.icon(
               onPressed: selectedSeries.length >= 2 && allSeries.isNotEmpty
                   ? () {
                       Navigator.push(
@@ -205,7 +218,27 @@ class _HomeScreenState extends State<HomeScreen> {
                       );
                     }
                   : null,
-              child: Text(_getText('continue', context)),
+              icon: const Icon(Icons.play_arrow, size: 24),
+              label: Text(
+                _getText('continue', context),
+                style: const TextStyle(
+                  fontSize: 18,
+                  fontWeight: FontWeight.w600,
+                ),
+              ),
+              style: ElevatedButton.styleFrom(
+                minimumSize: const Size(double.infinity, 60),
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 32,
+                  vertical: 16,
+                ),
+                backgroundColor: Theme.of(context).primaryColor,
+                foregroundColor: Colors.white,
+                elevation: 3,
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(10),
+                ),
+              ),
             ),
           ),
         ],

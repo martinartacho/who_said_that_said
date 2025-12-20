@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
+import 'dart:convert';
+import 'package:flutter/services.dart';
 import '../models/game_config.dart';
 import '../providers/locale_provider.dart';
 import 'game_screen.dart';
@@ -20,6 +22,8 @@ class _ConfigScreenState extends State<ConfigScreen> {
   String timer = 'sin tiempo';
   int questionCount = 5;
   String selectedLanguage = 'en';
+  List<String> allSeries = []; // Lista de todas las series disponibles
+  bool isLoading = true;
 
   @override
   void initState() {
@@ -29,6 +33,33 @@ class _ConfigScreenState extends State<ConfigScreen> {
 
     final provider = Provider.of<LocaleProvider>(context, listen: false);
     selectedLanguage = provider.currentLanguageCode;
+
+    // Cargar las series al inicializar
+    _loadSeries();
+  }
+
+  // Método para cargar las series desde quotes.json
+  Future<void> _loadSeries() async {
+    try {
+      final String jsonString =
+          await rootBundle.loadString('assets/data/quotes.json');
+      final Map<String, dynamic> jsonData = json.decode(jsonString);
+
+      // Extraer las series del JSON
+      final List<dynamic> seriesList = jsonData['series'];
+      final List<String> seriesNames =
+          seriesList.map<String>((series) => series['name'] as String).toList();
+
+      setState(() {
+        allSeries = seriesNames;
+        isLoading = false;
+      });
+    } catch (e) {
+      print('Error cargando series: $e');
+      setState(() {
+        isLoading = false;
+      });
+    }
   }
 
   @override
@@ -46,6 +77,7 @@ class _ConfigScreenState extends State<ConfigScreen> {
     final Map<String, Map<String, String>> translations = {
       'en': {
         'configTitle': 'Game Configuration',
+        'selectSeries': 'Select Series:',
         'selectedSeries': 'Selected Series:',
         'gameMode': 'Game Mode:',
         'individual': 'Individual',
@@ -63,9 +95,14 @@ class _ConfigScreenState extends State<ConfigScreen> {
         'english': 'English',
         'spanish': 'Spanish',
         'catalan': 'Catalan',
+        'selectAll': 'Select All',
+        'deselectAll': 'Deselect All',
+        'loadingSeries': 'Loading series...',
+        'noSeriesAvailable': 'No series available',
       },
       'es': {
         'configTitle': 'Configuración del Juego',
+        'selectSeries': 'Seleccionar Series:',
         'selectedSeries': 'Series seleccionadas:',
         'gameMode': 'Modalidad:',
         'individual': 'Individual',
@@ -83,9 +120,14 @@ class _ConfigScreenState extends State<ConfigScreen> {
         'english': 'Inglés',
         'spanish': 'Español',
         'catalan': 'Catalán',
+        'selectAll': 'Seleccionar Todas',
+        'deselectAll': 'Deseleccionar Todas',
+        'loadingSeries': 'Cargando series...',
+        'noSeriesAvailable': 'No hay series disponibles',
       },
       'ca': {
         'configTitle': 'Configuració del Joc',
+        'selectSeries': 'Seleccionar Sèries:',
         'selectedSeries': 'Sèries seleccionades:',
         'gameMode': 'Modalitat:',
         'individual': 'Individual',
@@ -103,6 +145,10 @@ class _ConfigScreenState extends State<ConfigScreen> {
         'english': 'Anglès',
         'spanish': 'Espanyol',
         'catalan': 'Català',
+        'selectAll': 'Seleccionar Totes',
+        'deselectAll': 'Deseleccionar Totes',
+        'loadingSeries': 'Carregant sèries...',
+        'noSeriesAvailable': 'No hi ha sèries disponibles',
       },
     };
 
@@ -115,7 +161,7 @@ class _ConfigScreenState extends State<ConfigScreen> {
 
     return Scaffold(
       appBar: AppBar(
-        title: Text(_getText('configTitle', context)), // Usando traducción
+        title: Text(_getText('configTitle', context)),
         leading: IconButton(
           icon: const Icon(Icons.arrow_back),
           onPressed: () => Navigator.pop(context),
@@ -167,29 +213,120 @@ class _ConfigScreenState extends State<ConfigScreen> {
 
           const SizedBox(height: 16),
 
-          // Series seleccionadas
+          // SELECTOR DE SERIES
+          /*
           Card(
             child: Padding(
               padding: const EdgeInsets.all(16.0),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(
-                    _getText('selectedSeries', context),
-                    style: const TextStyle(fontWeight: FontWeight.bold),
+                  Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    children: [
+                      Text(
+                        _getText('selectSeries', context),
+                        style: const TextStyle(fontWeight: FontWeight.bold),
+                      ),
+                      Row(
+                        children: [
+                          TextButton(
+                            onPressed: allSeries.isNotEmpty
+                                ? () {
+                                    setState(() {
+                                      selectedSeries = List.from(allSeries);
+                                    });
+                                  }
+                                : null,
+                            child: Text(_getText('selectAll', context)),
+                          ),
+                          TextButton(
+                            onPressed: selectedSeries.isNotEmpty
+                                ? () {
+                                    setState(() {
+                                      selectedSeries.clear();
+                                    });
+                                  }
+                                : null,
+                            child: Text(_getText('deselectAll', context)),
+                          ),
+                        ],
+                      ),
+                    ],
                   ),
                   const SizedBox(height: 8),
-                  Wrap(
-                    spacing: 8,
-                    children: selectedSeries
-                        .map((series) => Chip(label: Text(series)))
-                        .toList(),
-                  ),
+
+                  if (isLoading)
+                    Center(
+                      child: Padding(
+                        padding: const EdgeInsets.all(16.0),
+                        child: Column(
+                          children: [
+                            const CircularProgressIndicator(),
+                            const SizedBox(height: 8),
+                            Text(_getText('loadingSeries', context)),
+                          ],
+                        ),
+                      ),
+                    )
+                  else if (allSeries.isEmpty)
+                    Center(
+                      child: Padding(
+                        padding: const EdgeInsets.all(16.0),
+                        child: Text(_getText('noSeriesAvailable', context)),
+                      ),
+                    )
+                  else
+                    Wrap(
+                      spacing: 8,
+                      runSpacing: 8,
+                      children: allSeries.map((series) {
+                        bool isSelected = selectedSeries.contains(series);
+                        return FilterChip(
+                          label: Text(series),
+                          selected: isSelected,
+                          onSelected: (selected) {
+                            setState(() {
+                              if (selected) {
+                                selectedSeries.add(series);
+                              } else {
+                                selectedSeries.remove(series);
+                              }
+                            });
+                          },
+                          selectedColor:
+                              Theme.of(context).primaryColor.withOpacity(0.3),
+                          checkmarkColor: Theme.of(context).primaryColor,
+                        );
+                      }).toList(),
+                    ),
+
+                  // Mostrar series seleccionadas
+                  if (selectedSeries.isNotEmpty) ...[
+                    const SizedBox(height: 16),
+                    Text(
+                      _getText('selectedSeries', context),
+                      style: const TextStyle(fontWeight: FontWeight.bold),
+                    ),
+                    const SizedBox(height: 8),
+                    Wrap(
+                      spacing: 8,
+                      runSpacing: 4,
+                      children: selectedSeries
+                          .map((series) => Chip(
+                                label: Text(series),
+                                backgroundColor: Theme.of(context)
+                                    .primaryColor
+                                    .withOpacity(0.2),
+                              ))
+                          .toList(),
+                    ),
+                  ],
                 ],
               ),
             ),
           ),
-
+          */
           const SizedBox(height: 16),
 
           // Modalidad de juego
@@ -390,34 +527,69 @@ class _ConfigScreenState extends State<ConfigScreen> {
               ),
               const SizedBox(width: 16),
               Expanded(
-                child: ElevatedButton(
-                  onPressed: () {
-                    final players = playerControllers
-                        .map((c) => c.text.trim())
-                        .where((text) => text.isNotEmpty)
-                        .toList();
+                child: ElevatedButton.icon(
+                  onPressed: selectedSeries.isEmpty
+                      ? null
+                      : () {
+                          final players = playerControllers
+                              .map((c) => c.text.trim())
+                              .where((text) => text.isNotEmpty)
+                              .toList();
 
-                    // Si es individual y no hay jugadores, añadir "Player 1"
-                    if (gameMode == 'individual' && players.isEmpty) {
-                      players.add(_getText('player', context) + ' 1');
-                    }
+                          // Si es individual y no hay jugadores, añadir "Player 1"
+                          if (gameMode == 'individual' && players.isEmpty) {
+                            players.add(_getText('player', context) + ' 1');
+                          }
 
-                    final config = GameConfig(
-                      selectedSeries: selectedSeries,
-                      gameMode: gameMode,
-                      players: players,
-                      timer: timer,
-                      questionCount: questionCount,
-                    );
+                          // Validar que haya al menos un jugador en modo grupo
+                          if (gameMode == 'group' && players.length < 2) {
+                            ScaffoldMessenger.of(context).showSnackBar(
+                              SnackBar(
+                                content: Text(
+                                  _getText('group', context).contains('2-4')
+                                      ? 'Se necesitan al menos 2 jugadores para modo grupo'
+                                      : 'At least 2 players needed for group mode',
+                                ),
+                              ),
+                            );
+                            return;
+                          }
 
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (context) => GameScreen(config: config),
-                      ),
-                    );
-                  },
-                  child: Text(_getText('startGame', context)),
+                          final config = GameConfig(
+                            selectedSeries: selectedSeries,
+                            gameMode: gameMode,
+                            players: players,
+                            timer: timer,
+                            questionCount: questionCount,
+                          );
+
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (context) => GameScreen(config: config),
+                            ),
+                          );
+                        },
+                  icon: const Icon(Icons.play_arrow, size: 24),
+                  label: Text(
+                    _getText('startGame', context),
+                    style: const TextStyle(
+                        fontSize: 16, fontWeight: FontWeight.w600),
+                  ),
+                  style: ElevatedButton.styleFrom(
+                    minimumSize: const Size(
+                        0, 50), // Altura fija, ancho flexible por Expanded
+                    padding: const EdgeInsets.symmetric(
+                        horizontal: 16, vertical: 12),
+                    backgroundColor: Theme.of(context).primaryColor,
+                    foregroundColor: Colors.white,
+                    elevation: 2,
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(8),
+                    ),
+                    disabledBackgroundColor: Colors.grey.shade400,
+                    disabledForegroundColor: Colors.white,
+                  ),
                 ),
               ),
             ],

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/foundation.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'dart:convert';
@@ -6,6 +7,7 @@ import '../models/game_config.dart';
 import '../models/quote.dart';
 import '../services/quote_service.dart';
 import '../providers/locale_provider.dart';
+import 'package:flutter/services.dart';
 
 class GameScreen extends StatefulWidget {
   final GameConfig config;
@@ -38,15 +40,31 @@ class _GameScreenState extends State<GameScreen> {
   bool gameFinished = false;
   List<Map<String, dynamic>> gameResults = [];
 
+  // // Obtener variables de forma dinamica
+  late List<Map<String, dynamic>> _allSeriesData =
+      []; // Todas las series del JSON
+  List<String> _selectedSeriesCharacters =
+      []; // Personajes de series seleccionadas
+  bool _seriesDataLoaded = false;
+
   // Historial de logs
   List<String> gameLogs = [];
+
+  // Control para tooltip
+  bool _isTooltipVisible = false;
+  OverlayEntry? _tooltipEntry;
+
+  // Control para diálogo
+  bool _dialogShown = false;
 
   @override
   void initState() {
     super.initState();
+    print('🎮 GameScreen initState()');
     // Inicializar puntuaciones según número de jugadores
-    final playerCount =
-        widget.config.players.isNotEmpty ? widget.config.players.length : 1;
+    final playerCount = widget.config.players.isNotEmpty
+        ? widget.config.players.length
+        : 1;
     playerScores = List<int>.filled(playerCount, 0);
 
     // Inicializar estadísticas
@@ -58,21 +76,34 @@ class _GameScreenState extends State<GameScreen> {
     gameLogs.add('📊 Modo: ${widget.config.gameMode}');
     gameLogs.add('📺 Series: ${widget.config.selectedSeries.join(", ")}');
     gameLogs.add(
-        '❓ Preguntas: ${widget.config.questionCount == 0 ? "Sin límite" : widget.config.questionCount}');
+      '❓ Preguntas: ${widget.config.questionCount == 0 ? "Sin límite" : widget.config.questionCount}',
+    );
 
     _loadGameQuotes();
+  }
+
+  @override
+  void dispose() {
+    _hideAnswerTooltip();
+    super.dispose();
   }
 
   Future<void> _loadGameQuotes() async {
     try {
       setState(() => isLoading = true);
 
+      // Cargar citas
       final allQuotes = await QuoteService.loadQuotes();
+
+      // Cargar datos de series
+      await _loadSeriesData();
 
       // Filtrar por series seleccionadas
       final filteredQuotes = allQuotes
-          .where((quote) =>
-              widget.config.selectedSeries.contains(quote.correctSeries))
+          .where(
+            (quote) =>
+                widget.config.selectedSeries.contains(quote.correctSeries),
+          )
           .toList();
 
       if (filteredQuotes.isEmpty) {
@@ -102,9 +133,48 @@ class _GameScreenState extends State<GameScreen> {
     }
   }
 
+  // MÉTODO para cargar datos de series
+  Future<void> _loadSeriesData() async {
+    try {
+      // Cargar el JSON completo
+      final jsonString = await rootBundle.loadString('assets/data/quotes.json');
+      final Map<String, dynamic> jsonData = json.decode(jsonString);
+
+      // Obtener todas las series
+      _allSeriesData = List<Map<String, dynamic>>.from(jsonData['series']);
+
+      // Obtener personajes de las series seleccionadas
+      _selectedSeriesCharacters = _getCharactersFromSelectedSeries();
+
+      _seriesDataLoaded = true;
+      _addLog('📊 Cargados datos de ${_allSeriesData.length} series');
+    } catch (e) {
+      print('Error cargando datos de series: $e');
+      _seriesDataLoaded = false;
+    }
+  }
+
+  // MÉTODO para obtener personajes de series seleccionadas
+  List<String> _getCharactersFromSelectedSeries() {
+    Set<String> characters = {};
+
+    for (var seriesName in widget.config.selectedSeries) {
+      final series = _allSeriesData.firstWhere(
+        (s) => s['name'] == seriesName,
+        orElse: () => {'characters': []},
+      );
+
+      final seriesChars = List<String>.from(series['characters'] ?? []);
+      characters.addAll(seriesChars);
+    }
+
+    return characters.toList();
+  }
+
   void _addLog(String message) {
     gameLogs.add(
-        '${DateTime.now().hour}:${DateTime.now().minute}:${DateTime.now().second} - $message');
+      '${DateTime.now().hour}:${DateTime.now().minute}:${DateTime.now().second} - $message',
+    );
     // Mantener solo los últimos 20 logs
     if (gameLogs.length > 20) {
       gameLogs.removeAt(0);
@@ -134,47 +204,58 @@ class _GameScreenState extends State<GameScreen> {
   }
 
   List<String> _getCharacterOptionsForSeries(String series) {
-    final Map<String, List<String>> seriesCharacters = {
-      'The Office': [
-        'Michael Scott',
-        'Dwight Schrute',
-        'Jim Halpert',
-        'Pam Beesly',
-        'Andy Bernard',
-        'Stanley Hudson'
-      ],
-      'Friends': [
-        'Joey Tribbiani',
-        'Ross Geller',
-        'Chandler Bing',
-        'Phoebe Buffay',
-        'Monica Geller',
-        'Rachel Green'
-      ],
-      'Parks and Recreation': [
-        'Leslie Knope',
-        'Ron Swanson',
-        'April Ludgate',
-        'Andy Dwyer',
-        'Tom Haverford'
-      ],
-      'The Good Place': [
-        'Eleanor Shellstrop',
-        'Chidi Anagonye',
-        'Tahani Al-Jamil',
-        'Jason Mendoza'
-      ],
-      'Brooklyn 99': [
-        'Jake Peralta',
-        'Raymond Holt',
-        'Amy Santiago',
-        'Rosa Diaz',
-        'Terry Jeffords'
-      ],
-    };
+    if (!_seriesDataLoaded) {
+      // Fallback si no se cargaron los datos
+      return ['Character 1', 'Character 2', 'Character 3', 'Character 4'];
+    }
 
-    return seriesCharacters[series] ??
-        ['Character 1', 'Character 2', 'Character 3', 'Character 4'];
+    // 1. Obtener el personaje correcto de la cita actual
+    final currentQuote = gameQuotes[currentQuestion - 1];
+    final correctCharacter = currentQuote.character!;
+
+    List<String> options = [correctCharacter];
+    List<String> availableCharacters = List.from(_selectedSeriesCharacters);
+
+    // 2. Remover el personaje correcto para no duplicar
+    availableCharacters.remove(correctCharacter);
+
+    // 3. Si no hay suficientes personajes en series seleccionadas,
+    // buscar personajes de TODAS las series
+    if (availableCharacters.length < 3) {
+      Set<String> allCharacters = {};
+
+      // Obtener personajes de TODAS las series
+      for (var seriesData in _allSeriesData) {
+        final chars = List<String>.from(seriesData['characters'] ?? []);
+        allCharacters.addAll(chars);
+      }
+
+      // Remover el personaje correcto
+      allCharacters.remove(correctCharacter);
+
+      // Añadir personajes adicionales
+      final additionalChars = allCharacters
+          .where((char) => !availableCharacters.contains(char))
+          .toList();
+
+      availableCharacters.addAll(additionalChars);
+    }
+
+    // 4. Seleccionar 3 personajes incorrectos
+    availableCharacters.shuffle();
+    for (int i = 0; i < 3 && i < availableCharacters.length; i++) {
+      options.add(availableCharacters[i]);
+    }
+
+    // 5. Asegurar que siempre haya 4 opciones
+    while (options.length < 4) {
+      options.add("Character ${options.length}");
+    }
+
+    // 6. Mezclar el orden final
+    options.shuffle();
+
+    return options;
   }
 
   void answerQuestion(bool isCorrect, String? answer) {
@@ -187,7 +268,8 @@ class _GameScreenState extends State<GameScreen> {
         seriesCorrect = isCorrect;
 
         // LOGS PARA DEPURAR
-        final playerName = widget.config.players.isNotEmpty &&
+        final playerName =
+            widget.config.players.isNotEmpty &&
                 currentPlayerIndex < widget.config.players.length
             ? widget.config.players[currentPlayerIndex]
             : 'Jugador ${currentPlayerIndex + 1}';
@@ -209,7 +291,8 @@ class _GameScreenState extends State<GameScreen> {
         _prepareCurrentQuestion();
       } else {
         // Guardar estadística de personaje
-        final playerName = widget.config.players.isNotEmpty &&
+        final playerName =
+            widget.config.players.isNotEmpty &&
                 currentPlayerIndex < widget.config.players.length
             ? widget.config.players[currentPlayerIndex]
             : 'Jugador ${currentPlayerIndex + 1}';
@@ -288,10 +371,12 @@ class _GameScreenState extends State<GameScreen> {
       final correctSeries = playerStats[i].where((correct) => correct).length;
       final totalSeries = playerStats[i].length;
 
-      final characterAttempts =
-          characterStats[i].where((stat) => stat != null).length;
-      final correctCharacters =
-          characterStats[i].where((stat) => stat == true).length;
+      final characterAttempts = characterStats[i]
+          .where((stat) => stat != null)
+          .length;
+      final correctCharacters = characterStats[i]
+          .where((stat) => stat == true)
+          .length;
 
       gameResults.add({
         'playerName': playerNames[i],
@@ -300,8 +385,9 @@ class _GameScreenState extends State<GameScreen> {
         'totalSeries': totalSeries,
         'correctCharacters': correctCharacters,
         'characterAttempts': characterAttempts,
-        'seriesPercentage':
-            totalSeries > 0 ? (correctSeries / totalSeries * 100).round() : 0,
+        'seriesPercentage': totalSeries > 0
+            ? (correctSeries / totalSeries * 100).round()
+            : 0,
         'characterPercentage': characterAttempts > 0
             ? (correctCharacters / characterAttempts * 100).round()
             : 0,
@@ -315,8 +401,11 @@ class _GameScreenState extends State<GameScreen> {
 
   Future<void> _saveGameResults() async {
     try {
+      print('🔄 Iniciando guardado de resultados...');
       final prefs = await SharedPreferences.getInstance();
       final savedGames = prefs.getStringList('saved_games') ?? [];
+
+      print('📊 Antes del guardado - Total juegos: ${savedGames.length}');
 
       final gameData = {
         'date': DateTime.now().toIso8601String(),
@@ -328,19 +417,103 @@ class _GameScreenState extends State<GameScreen> {
         },
       };
 
+      print('💾 Datos a guardar:');
+      print('   📅 Fecha: ${gameData['date']}');
+      print('   🎯 Modo: ${widget.config.gameMode}');
+      print('   📺 Series: ${widget.config.selectedSeries}');
+      print('   👥 Resultados:');
+      for (var result in gameResults) {
+        print(
+          '      👤 ${result['playerName']}: ${result['totalScore']} puntos',
+        );
+      }
+
       savedGames.add(json.encode(gameData));
 
       if (savedGames.length > 50) {
+        print('🗑️ Eliminando juego más antiguo (límite: 50 juegos)');
         savedGames.removeAt(0);
       }
 
       await prefs.setStringList('saved_games', savedGames);
+
+      // Verificar que se guardó
+      final verifyGames = prefs.getStringList('saved_games') ?? [];
+      print('✅ Después del guardado - Total juegos: ${verifyGames.length}');
     } catch (e) {
-      print('Error saving game results: $e');
+      print('❌ Error saving game results: $e');
+      print('🔍 Stack trace: $e');
+    }
+  }
+
+  Future<void> _debugShowSavedGames() async {
+    try {
+      print('🔍 === DEPURACIÓN: Juegos Guardados ===');
+
+      final prefs = await SharedPreferences.getInstance();
+      final savedGames = prefs.getStringList('saved_games') ?? [];
+
+      if (savedGames.isEmpty) {
+        print('📭 No hay juegos guardados');
+        return;
+      }
+
+      print('📂 Total de juegos guardados: ${savedGames.length}');
+      print(''); // Línea en blanco para separar
+
+      for (int i = 0; i < savedGames.length; i++) {
+        try {
+          final dynamic decoded = json.decode(savedGames[i]);
+
+          if (decoded is Map<String, dynamic>) {
+            final gameData = decoded;
+
+            print('🎮 Juego ${i + 1}:');
+            print('   📅 Fecha: ${gameData['date'] ?? "Desconocida"}');
+
+            if (gameData['config'] is Map<String, dynamic>) {
+              final config = gameData['config'] as Map<String, dynamic>;
+              print('   🎯 Modo: ${config['gameMode'] ?? "Desconocido"}');
+              print('   📺 Series: ${config['selectedSeries'] ?? []}');
+            }
+
+            if (gameData['results'] is List) {
+              final results = gameData['results'] as List;
+              print('   👥 Jugadores: ${results.length}');
+
+              for (var result in results) {
+                if (result is Map<String, dynamic>) {
+                  print(
+                    '      👤 ${result['playerName'] ?? "Desconocido"}: '
+                    '${result['totalScore'] ?? 0} puntos',
+                  );
+                }
+              }
+            }
+          } else {
+            print('⚠️ Juego ${i + 1}: Formato inesperado');
+          }
+        } catch (e) {
+          print('❌ Error procesando juego ${i + 1}: $e');
+        }
+        print(''); // Separador entre juegos
+      }
+
+      print('🔍 === FIN DEPURACIÓN ===');
+    } catch (e) {
+      print('❌ Error crítico leyendo juegos guardados: $e');
     }
   }
 
   void _showGameOverDialog() {
+    if (_dialogShown) {
+      print('⚠️ Diálogo ya mostrado, ignorando...');
+      return;
+    }
+
+    print('📋 Mostrando diálogo de Game Over...');
+    _dialogShown = true;
+
     final l10n = _getTexts(context);
 
     showDialog(
@@ -359,8 +532,7 @@ class _GameScreenState extends State<GameScreen> {
                 children: [
                   Text(
                     l10n['finalScore']!,
-                    style: const TextStyle(
-                        fontWeight: FontWeight.bold, fontSize: 16),
+                    style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16),
                   ),
                   const SizedBox(height: 10),
 
@@ -392,13 +564,17 @@ class _GameScreenState extends State<GameScreen> {
                             const SizedBox(height: 4),
                             Text(
                               'Series: ${result['correctSeries']}/${result['totalSeries']} (${result['seriesPercentage']}%)',
-                              style: const TextStyle(
-                                  fontSize: 14, color: Colors.grey),
+                              style: TextStyle(
+                                fontSize: 14,
+                                color: Colors.grey,
+                              ),
                             ),
                             Text(
                               'Personajes: ${result['correctCharacters']}/${result['characterAttempts']} (${result['characterPercentage']}%)',
-                              style: const TextStyle(
-                                  fontSize: 14, color: Colors.grey),
+                              style: TextStyle(
+                                fontSize: 14,
+                                color: Colors.grey,
+                              ),
                             ),
                           ],
                         ),
@@ -408,16 +584,17 @@ class _GameScreenState extends State<GameScreen> {
 
                   const SizedBox(height: 15),
 
-                  // Opción para guardar resultados
+                  // Opción para guardar resultados (SIMPLIFICADO: siempre guardar)
                   if (widget.config.gameMode == 'individual')
-                    CheckboxListTile(
-                      title: Text(l10n['saveResults']!),
-                      value: saveResults,
-                      onChanged: (value) {
-                        setState(() {
-                          saveResults = value ?? true;
-                        });
-                      },
+                    Padding(
+                      padding: const EdgeInsets.all(8.0),
+                      child: Text(
+                        'Los resultados se guardarán automáticamente',
+                        style: TextStyle(
+                          fontStyle: FontStyle.italic,
+                          color: Colors.grey.shade600,
+                        ),
+                      ),
                     ),
 
                   const SizedBox(height: 10),
@@ -426,37 +603,25 @@ class _GameScreenState extends State<GameScreen> {
             ),
             actions: [
               TextButton(
-                onPressed: () =>
-                    Navigator.popUntil(context, ModalRoute.withName('/')),
+                onPressed: () {
+                  print('🏠 Volviendo al inicio...');
+                  Navigator.popUntil(context, ModalRoute.withName('/'));
+                },
                 child: Text(l10n['backToHome']!),
               ),
+
+              // BOTÓN "JUGAR OTRA VEZ" DESHABILITADO TEMPORALMENTE
               if (widget.config.gameMode == 'individual')
                 TextButton(
                   onPressed: () async {
-                    if (saveResults) {
-                      await _saveGameResults();
-                    }
-                    Navigator.pop(context);
-                    setState(() {
-                      currentQuestion = 1;
-                      playerScores = List<int>.filled(playerScores.length, 0);
-                      currentPlayerIndex = 0;
-                      gameQuotes.shuffle();
-                      currentPhase = 1;
-                      seriesAnswer = null;
-                      seriesCorrect = null;
-                      characterOptions = [];
-                      correctCharacter = null;
-                      playerStats =
-                          List.generate(playerScores.length, (_) => []);
-                      characterStats =
-                          List.generate(playerScores.length, (_) => []);
-                      gameFinished = false;
-                      gameResults.clear();
-                      gameLogs.clear();
-                      gameLogs.add('🔄 Juego reiniciado');
-                      _prepareCurrentQuestion();
-                    });
+                    print('🎮 Botón "Jugar otra vez" presionado');
+                    Navigator.pop(context); // Cerrar el diálogo
+
+                    // Guardar resultados automáticamente
+                    await _saveGameResults();
+
+                    // Reiniciar el juego
+                    _restartGame();
                   },
                   child: Text(l10n['playAgain']!),
                 ),
@@ -464,7 +629,56 @@ class _GameScreenState extends State<GameScreen> {
           );
         },
       ),
-    );
+    ).then((value) {
+      print('🗑️ Diálogo cerrado');
+      _dialogShown = false;
+      // Guardar resultados cuando se cierra el diálogo
+      if (widget.config.gameMode == 'individual') {
+        _saveGameResults();
+      }
+    });
+  }
+
+  void _restartGame() {
+    print('🔄 Reiniciando juego...');
+
+    // Resetear todas las variables
+    setState(() {
+      currentQuestion = 1;
+      playerScores = List<int>.filled(
+        widget.config.players.isNotEmpty ? widget.config.players.length : 1,
+        0,
+      );
+      currentPlayerIndex = 0;
+
+      // Barajar las citas nuevamente
+      gameQuotes.shuffle();
+
+      currentPhase = 1;
+      seriesAnswer = null;
+      seriesCorrect = null;
+      characterOptions = [];
+      correctCharacter = null;
+
+      final playerCount = playerScores.length;
+      playerStats = List.generate(playerCount, (_) => []);
+      characterStats = List.generate(playerCount, (_) => []);
+
+      gameFinished = false;
+      gameResults.clear();
+      gameLogs.clear();
+      gameLogs.add('🔄 Juego reiniciado');
+
+      isLoading = false;
+      _dialogShown = false;
+
+      // Preparar la primera pregunta
+      if (gameQuotes.isNotEmpty) {
+        _prepareCurrentQuestion();
+      }
+    });
+
+    print('✅ Juego reiniciado exitosamente');
   }
 
   void _showGameLogs() {
@@ -497,12 +711,17 @@ class _GameScreenState extends State<GameScreen> {
 
                     return Container(
                       padding: const EdgeInsets.symmetric(
-                          vertical: 4, horizontal: 0),
+                        vertical: 4,
+                        horizontal: 0,
+                      ),
                       decoration: BoxDecoration(
                         border: index < gameLogs.length - 1
                             ? const Border(
-                                bottom:
-                                    BorderSide(color: Colors.grey, width: 0.2))
+                                bottom: BorderSide(
+                                  color: Colors.grey,
+                                  width: 0.2,
+                                ),
+                              )
                             : null,
                       ),
                       child: Text(
@@ -512,8 +731,8 @@ class _GameScreenState extends State<GameScreen> {
                           color: isError
                               ? Colors.red.shade700
                               : isSuccess
-                                  ? Colors.green.shade700
-                                  : Colors.grey.shade700,
+                              ? Colors.green.shade700
+                              : Colors.grey.shade700,
                           fontFamily: 'Monospace',
                         ),
                       ),
@@ -526,6 +745,206 @@ class _GameScreenState extends State<GameScreen> {
             onPressed: () => Navigator.pop(context),
             child: const Text('Cerrar'),
           ),
+        ],
+      ),
+    );
+  }
+
+  // =============== FUNCIONES PARA MOSTRAR RESPUESTAS ===============
+
+  void _showAnswerTooltip(
+    BuildContext context,
+    Quote quote,
+    int phase,
+    bool fromMouse,
+  ) {
+    if (!fromMouse) return;
+    if (!fromMouse || widget.config.gameMode != 'individual') return;
+
+    if (_isTooltipVisible) return;
+
+    final overlay = Overlay.of(context);
+    final renderBox = context.findRenderObject() as RenderBox?;
+    if (renderBox == null) return;
+
+    final offset = renderBox.localToGlobal(Offset.zero);
+
+    _hideAnswerTooltip();
+
+    _isTooltipVisible = true;
+
+    _tooltipEntry = OverlayEntry(
+      builder: (context) => Positioned(
+        left: offset.dx + 10,
+        top: offset.dy + 50,
+        child: MouseRegion(
+          onExit: (event) => _hideAnswerTooltip(),
+          child: Material(
+            elevation: 4,
+            borderRadius: BorderRadius.circular(8),
+            child: Container(
+              padding: const EdgeInsets.all(12),
+              decoration: BoxDecoration(
+                color: Colors.yellow.shade100,
+                borderRadius: BorderRadius.circular(8),
+                border: Border.all(color: Colors.orange.shade300),
+              ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Text(
+                    'Respuesta correcta:',
+                    style: TextStyle(
+                      fontSize: 12,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.orange.shade800,
+                    ),
+                  ),
+                  const SizedBox(height: 4),
+                  Text(
+                    phase == 1 ? quote.correctSeries! : quote.character!,
+                    style: TextStyle(
+                      fontSize: 14,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.green.shade800,
+                    ),
+                  ),
+                  if (phase == 2)
+                    Text(
+                      'Serie: ${quote.correctSeries!}',
+                      style: TextStyle(
+                        fontSize: 12,
+                        color: Colors.grey.shade600,
+                      ),
+                    ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+
+    overlay?.insert(_tooltipEntry!);
+  }
+
+  void _hideAnswerTooltip() {
+    _isTooltipVisible = false;
+    if (_tooltipEntry != null) {
+      _tooltipEntry!.remove();
+      _tooltipEntry = null;
+    }
+  }
+
+  void _showAnswerDialog(BuildContext context, Quote quote, int phase) {
+    final l10n = _getTexts(context);
+
+    showDialog(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: Row(
+          children: [
+            Icon(Icons.lightbulb_outline, color: Colors.yellow.shade700),
+            const SizedBox(width: 10),
+            Text(l10n['hint'] ?? 'Pista'),
+          ],
+        ),
+        content: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              phase == 1 ? l10n['seriesQuestion']! : l10n['characterQuestion']!,
+              style: const TextStyle(fontWeight: FontWeight.bold),
+            ),
+            const SizedBox(height: 15),
+            Container(
+              padding: const EdgeInsets.all(12),
+              decoration: BoxDecoration(
+                color: Colors.green.shade50,
+                borderRadius: BorderRadius.circular(8),
+                border: Border.all(color: Colors.green.shade200),
+              ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    '${phase == 1 ? 'Serie' : 'Personaje'}:',
+                    style: TextStyle(
+                      fontSize: 12,
+                      color: Colors.green.shade700,
+                    ),
+                  ),
+                  Text(
+                    phase == 1 ? quote.correctSeries! : quote.character!,
+                    style: TextStyle(
+                      fontSize: 18,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.green.shade800,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            if (phase == 2) ...[
+              const SizedBox(height: 10),
+              Container(
+                padding: const EdgeInsets.all(10),
+                decoration: BoxDecoration(
+                  color: Colors.blue.shade50,
+                  borderRadius: BorderRadius.circular(8),
+                  border: Border.all(color: Colors.blue.shade200),
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      'Serie:',
+                      style: TextStyle(
+                        fontSize: 12,
+                        color: Colors.blue.shade700,
+                      ),
+                    ),
+                    Text(
+                      quote.correctSeries!,
+                      style: TextStyle(
+                        fontSize: 16,
+                        fontWeight: FontWeight.bold,
+                        color: Colors.blue.shade800,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ],
+            const SizedBox(height: 10),
+            Text(
+              'Esta es la respuesta correcta.',
+              style: TextStyle(
+                fontSize: 12,
+                fontStyle: FontStyle.italic,
+                color: Colors.grey.shade600,
+              ),
+            ),
+          ],
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(context),
+            child: Text(l10n['close'] ?? 'Cerrar'),
+          ),
+          if (widget.config.gameMode == 'individual')
+            TextButton(
+              onPressed: () {
+                Navigator.pop(context);
+                answerQuestion(
+                  true,
+                  phase == 1 ? quote.correctSeries! : quote.character!,
+                );
+              },
+              child: Text(l10n['useAnswer'] ?? 'Usar respuesta'),
+            ),
         ],
       ),
     );
@@ -555,6 +974,9 @@ class _GameScreenState extends State<GameScreen> {
         'playAgain': 'Play Again',
         'saveResults': 'Save my results',
         'loading': 'Loading...',
+        'hint': 'Hint',
+        'close': 'Close',
+        'useAnswer': 'Use answer',
       },
       'es': {
         'gameTitle': '¿Quién Dijo Eso?',
@@ -575,6 +997,9 @@ class _GameScreenState extends State<GameScreen> {
         'playAgain': 'Jugar otra vez',
         'saveResults': 'Guardar mis resultados',
         'loading': 'Cargando...',
+        'hint': 'Pista',
+        'close': 'Cerrar',
+        'useAnswer': 'Usar respuesta',
       },
       'ca': {
         'gameTitle': 'Qui Va Dir Això?',
@@ -587,7 +1012,7 @@ class _GameScreenState extends State<GameScreen> {
         'finish': 'Finalitzar Joc',
         'gameOver': 'Joc Acabat!',
         'finalScore': 'Puntuació final:',
-        'yourScore': 'La teva puntuació',
+        'yourScore': 'La teva puntuación',
         'winner': 'Guanyador',
         'tie': 'Empat',
         'player': 'Jugador',
@@ -595,6 +1020,9 @@ class _GameScreenState extends State<GameScreen> {
         'playAgain': 'Jugar una altra vegada',
         'saveResults': 'Guardar els meus resultats',
         'loading': 'Carregant...',
+        'hint': 'Pista',
+        'close': 'Tancar',
+        'useAnswer': 'Utilitzar resposta',
       },
     };
 
@@ -602,18 +1030,19 @@ class _GameScreenState extends State<GameScreen> {
   }
 
   Widget _buildLoadingScreen() {
-    return const Scaffold(
-      body: Center(
-        child: CircularProgressIndicator(),
-      ),
-    );
+    return const Scaffold(body: Center(child: CircularProgressIndicator()));
   }
 
   @override
   Widget build(BuildContext context) {
+    print(
+      '🏗️ GameScreen build() - isLoading: $isLoading, gameFinished: $gameFinished',
+    );
+
     if (isLoading) {
       final l10n = _getTexts(context);
       return Scaffold(
+        appBar: AppBar(title: Text(l10n['gameTitle']!)),
         body: Center(
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
@@ -676,13 +1105,47 @@ class _GameScreenState extends State<GameScreen> {
 
     // Si el juego ha terminado, mostrar pantalla de resultados
     if (gameFinished) {
+      print('🏁 Juego terminado, mostrando diálogo...');
+
+      // SOLUCIÓN SIMPLE: Mostrar el diálogo directamente sin banderas complicadas
       WidgetsBinding.instance.addPostFrameCallback((_) {
-        _showGameOverDialog();
+        print('📅 addPostFrameCallback ejecutado');
+
+        // Resetear la bandera primero
+        _dialogShown = false;
+
+        // Mostrar diálogo solo si estamos montados
+        if (mounted) {
+          _showGameOverDialog();
+        }
       });
 
-      return _buildLoadingScreen();
+      // Mientras se muestra el diálogo, mostrar pantalla congelada
+      return _buildFrozenGameScreen();
     }
 
+    // Juego en curso - pantalla normal
+    return _buildNormalGameScreen();
+  }
+
+  Widget _buildFrozenGameScreen() {
+    final l10n = _getTexts(context);
+    return Scaffold(
+      appBar: AppBar(title: Text(l10n['gameTitle']!)),
+      body: const Center(
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            CircularProgressIndicator(),
+            SizedBox(height: 20),
+            Text('Procesando resultados...'),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _buildNormalGameScreen() {
     final l10n = _getTexts(context);
     final currentQuote = gameQuotes[currentQuestion - 1];
 
@@ -697,32 +1160,23 @@ class _GameScreenState extends State<GameScreen> {
       currentOptions = widget.config.selectedSeries;
       currentQuestionText = l10n['seriesQuestion']!;
     } else {
-      // SIEMPRE mostrar pregunta de personaje
       currentOptions = characterOptions;
       currentQuestionText = l10n['characterQuestion']!;
-
-      // Añadir mensaje informativo si no acertó serie
-      if (seriesCorrect == false) {
-        WidgetsBinding.instance.addPostFrameCallback((_) {
-          final playerName = widget.config.players.isNotEmpty &&
-                  currentPlayerIndex < widget.config.players.length
-              ? widget.config.players[currentPlayerIndex]
-              : 'Jugador ${currentPlayerIndex + 1}';
-          _addLog(
-              '⚠️ $playerName: Intentando personaje (sin puntos por no acertar serie)');
-        });
-      }
     }
 
     return Scaffold(
       appBar: AppBar(
         title: Text(l10n['gameTitle']!),
         actions: [
-          // Botón para ver historial de logs
           IconButton(
-            icon: const Icon(Icons.history, color: Colors.blue),
+            icon: const Icon(Icons.list, color: Colors.blue),
             onPressed: _showGameLogs,
-            tooltip: 'Ver historial',
+            tooltip: 'Ver historial del juego',
+          ),
+          IconButton(
+            icon: const Icon(Icons.storage, color: Colors.green),
+            onPressed: _debugShowSavedGames,
+            tooltip: 'Depurar juegos guardados',
           ),
           IconButton(
             icon: const Icon(Icons.home),
@@ -740,13 +1194,17 @@ class _GameScreenState extends State<GameScreen> {
             children: [
               Text(
                 '${l10n['question']!} $currentQuestion/${gameQuotes.length}',
-                style:
-                    const TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+                style: const TextStyle(
+                  fontSize: 18,
+                  fontWeight: FontWeight.bold,
+                ),
               ),
               Text(
                 '${l10n['totalScore']!}: ${playerScores.reduce((a, b) => a + b)}',
-                style:
-                    const TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+                style: const TextStyle(
+                  fontSize: 18,
+                  fontWeight: FontWeight.bold,
+                ),
               ),
             ],
           ),
@@ -877,14 +1335,27 @@ class _GameScreenState extends State<GameScreen> {
               children: [
                 const Icon(Icons.format_quote, size: 30, color: Colors.grey),
                 const SizedBox(height: 10),
-                Text(
-                  '"${currentQuote.text}"',
-                  style: const TextStyle(
-                    fontSize: 20,
-                    fontStyle: FontStyle.italic,
-                    fontWeight: FontWeight.w500,
+                MouseRegion(
+                  onEnter: (event) => _showAnswerTooltip(
+                    context,
+                    currentQuote,
+                    currentPhase,
+                    true,
                   ),
-                  textAlign: TextAlign.center,
+                  onExit: (event) => _hideAnswerTooltip(),
+                  child: GestureDetector(
+                    onDoubleTap: () =>
+                        _showAnswerDialog(context, currentQuote, currentPhase),
+                    child: Text(
+                      '"${currentQuote.text}"',
+                      style: const TextStyle(
+                        fontSize: 20,
+                        fontStyle: FontStyle.italic,
+                        fontWeight: FontWeight.w500,
+                      ),
+                      textAlign: TextAlign.center,
+                    ),
+                  ),
                 ),
               ],
             ),
@@ -895,10 +1366,7 @@ class _GameScreenState extends State<GameScreen> {
           // Pregunta actual
           Text(
             currentQuestionText,
-            style: const TextStyle(
-              fontSize: 18,
-              fontWeight: FontWeight.bold,
-            ),
+            style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
             textAlign: TextAlign.center,
           ),
 
@@ -919,10 +1387,7 @@ class _GameScreenState extends State<GameScreen> {
                   elevation: 2,
                   margin: const EdgeInsets.symmetric(vertical: 4),
                   child: ListTile(
-                    title: Text(
-                      option,
-                      style: const TextStyle(fontSize: 16),
-                    ),
+                    title: Text(option, style: const TextStyle(fontSize: 16)),
                     trailing: const Icon(Icons.arrow_forward_ios, size: 14),
                     onTap: () => answerQuestion(isCorrect, option),
                   ),
@@ -945,7 +1410,9 @@ class _GameScreenState extends State<GameScreen> {
               ),
               onPressed: () {
                 _prepareGameResults();
-                _showGameOverDialog();
+                setState(() {
+                  gameFinished = true;
+                });
               },
             ),
           ),
@@ -956,8 +1423,11 @@ class _GameScreenState extends State<GameScreen> {
     );
   }
 
-  Widget _buildPlayerScore(
-      {required String name, required int score, required bool isCurrent}) {
+  Widget _buildPlayerScore({
+    required String name,
+    required int score,
+    required bool isCurrent,
+  }) {
     return Container(
       padding: const EdgeInsets.all(8),
       decoration: BoxDecoration(

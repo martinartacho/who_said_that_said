@@ -2,105 +2,4310 @@
   "quotes": [
     {
       "id": 1,
-      "text": "I'm not superstitious, but I am a little stitious.",
-      "correctSeries": "The Office",
-      "options": ["The Office", "Parks and Recreation", "Brooklyn 99", "Friends"],
-      "season": 7,
-      "episode": 9,
-      "character": "Michael Scott"
+      "text": "I laugh at gravity all the time. Hahaha, gravity.",
+      "correctSeries": "Avatar: The last airbender",
+      "character": "Aang",
+      "options": [
+        "Amy Wong",
+        "Michelle Mallon",
+        "Aang",
+        "Martin"
+      ]
     },
     {
       "id": 2,
-      "text": "Would I rather be feared or loved? Easy. Both. I want people to be afraid of how much they love me.",
-      "correctSeries": "The Office",
-      "options": ["The Office", "Succession", "Mad Men", "The Good Place"],
-      "season": 2,
-      "episode": 6,
-      "character": "Michael Scott"
+      "text": "Where we’re going, you won’t need any pants.",
+      "correctSeries": "Avatar: The last airbender",
+      "character": "Aang",
+      "options": [
+        "Moira Rose",
+        "Dwight Schrute",
+        "Aang",
+        "Midge Maisel"
+      ]
     },
     {
       "id": 3,
-      "text": "Sometimes I'll start a sentence and I don't even know where it's going. I just hope I find it along the way.",
-      "correctSeries": "The Office",
-      "options": ["The Office", "Parks and Recreation", "Fleabag", "Derry Girls"],
-      "season": 5,
-      "episode": 14,
-      "character": "Michael Scott"
+      "text": "We’re all connected. Everything is connected.",
+      "correctSeries": "Avatar: The last airbender",
+      "character": "Aang",
+      "options": [
+        "Aang",
+        "Duke Silver",
+        "Ryan Howard",
+        "Derek"
+      ]
     },
     {
       "id": 4,
-      "text": "I am running away from my responsibilities. And it feels good.",
-      "correctSeries": "The Office",
-      "options": ["The Office", "Friends", "The Marvelous Mrs. Maisel", "Futurama"],
-      "season": 4,
-      "episode": 1,
-      "character": "Michael Scott"
+      "text": "If I try, I fail. If I don’t try, I’m never going to get it.",
+      "correctSeries": "Avatar: The last airbender",
+      "character": "Aang",
+      "options": [
+        "Harry",
+        "Meredith Palmer",
+        "Aang",
+        "Moira Rose"
+      ]
     },
     {
       "id": 5,
-      "text": "You miss 100% of the shots you don't take. - Wayne Gretzky",
-      "correctSeries": "The Office",
-      "options": ["The Office", "Ted Lasso", "Brooklyn 99", "The Good Place"],
-      "season": 5,
-      "episode": 23,
-      "character": "Michael Scott"
+      "text": "It’s easy to do nothing. It’s hard to forgive.",
+      "correctSeries": "Avatar: The last airbender",
+      "character": "Aang",
+      "options": [
+        "Aang",
+        "Judge",
+        "Donna Meagle",
+        "Jim Halpert"
+      ]
     },
     {
       "id": 6,
-      "text": "How you doin'?",
-      "correctSeries": "Friends",
-      "options": ["Friends", "How I Met Your Mother", "The Office", "Seinfeld"],
-      "season": 4,
-      "episode": 1,
-      "character": "Joey Tribbiani"
+      "text": "The past can be a great teacher.",
+      "correctSeries": "Avatar: The last airbender",
+      "character": "Aang",
+      "options": [
+        "Burt Macklin",
+        "Michelle Mallon",
+        "Aang",
+        "Emperor Lrrr"
+      ]
     },
     {
       "id": 7,
-      "text": "We were on a break!",
-      "correctSeries": "Friends",
-      "options": ["Friends", "The Big Bang Theory", "How I Met Your Mother", "New Girl"],
-      "season": 3,
-      "episode": 15,
-      "character": "Ross Geller"
+      "text": "When we hit our lowest point, we are open to the greatest change.",
+      "correctSeries": "Avatar: The last airbender",
+      "character": "Aang",
+      "options": [
+        "Captain Holt",
+        "Aang",
+        "Janice",
+        "Dwight Schrute"
+      ]
     },
     {
       "id": 8,
-      "text": "Could I BE wearing any more clothes?",
-      "correctSeries": "Friends",
-      "options": ["Friends", "The Office", "Brooklyn 99", "Parks and Recreation"],
-      "season": 3,
-      "episode": 6,
-      "character": "Chandler Bing"
+      "text": "My own mother thought I was a monster… She was right of course, but it still hurt.",
+      "correctSeries": "Avatar: The last airbender",
+      "character": "Azula",
+      "options": [
+        "Midge Maisel",
+        "April Ludgate",
+        "Alexis Rose",
+        "Azula"
+      ]
     },
     {
       "id": 9,
-      "text": "Pivot! Pivot! Pivot!",
-      "correctSeries": "Friends",
-      "options": ["Friends", "The Office", "Brooklyn 99", "Seinfeld"],
-      "season": 5,
-      "episode": 16,
-      "character": "Ross Geller"
+      "text": "My cabbages!!",
+      "correctSeries": "Avatar: The last airbender",
+      "character": "Cabbages merchant",
+      "options": [
+        "Michael",
+        "Joey Tribbiani",
+        "Rosa Diaz",
+        "Cabbages merchant"
+      ]
     },
     {
       "id": 10,
-      "text": "They don't know that we know they know we know.",
+      "text": "Life happens wherever you are, whether you make it or not.",
+      "correctSeries": "Avatar: The last airbender",
+      "character": "Iroh",
+      "options": [
+        "God",
+        "Kevin Malone",
+        "Nandor the Relentless",
+        "Iroh"
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Sometimes life is like this tunnel. You can’t always see the light at the end of the tunnel, but if you keep moving, you will come to a better place.",
+      "correctSeries": "Avatar: The last airbender",
+      "character": "Iroh",
+      "options": [
+        "Bender Rodriguez",
+        "Duke Silver",
+        "Iroh",
+        "Gina Linetti"
+      ]
+    },
+    {
+      "id": 12,
+      "text": "You make one step backward, one slip-up, give me one reason to think you might hurt ***, and you won’t have to worry about your destiny anymore; because I’ll make sure your destiny ends, right then and there, permanently.",
+      "correctSeries": "Avatar: The last airbender",
+      "character": "Katara",
+      "options": [
+        "April Ludgate",
+        "Rachel Green",
+        "Katara",
+        "Phoebe Buffay"
+      ]
+    },
+    {
+      "id": 13,
+      "text": "But now you’re not letting yourself feel anything. I know sometimes it hurts more to hope and it hurts more to care. But you have to promise me that you won’t stop caring.",
+      "correctSeries": "Avatar: The last airbender",
+      "character": "Katara",
+      "options": [
+        "Laszlo Cravensworth",
+        "Katara",
+        "Bender Rodriguez",
+        "Michael"
+      ]
+    },
+    {
+      "id": 14,
+      "text": "My first girlfriend turned into the moon.",
+      "correctSeries": "Avatar: The last airbender",
+      "character": "Sokka",
+      "options": [
+        "Turanga Leela",
+        "Joel Maisel",
+        "Sokka",
+        "Sergeant Terry Jeffords"
+      ]
+    },
+    {
+      "id": 15,
+      "text": "I file hard. I need strong tabs.",
+      "correctSeries": "Brooklyn nine-nine",
+      "character": "Amy Santiago",
+      "options": [
+        "Amy Santiago",
+        "Andy Dwyer",
+        "Claire",
+        "Derek"
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Stop clapping, you idiots! We gotta move, move, move!",
+      "correctSeries": "Brooklyn nine-nine",
+      "character": "Amy Santiago",
+      "options": [
+        "Tom Haverford",
+        "Amy Santiago",
+        "Prison Mike",
+        "Leslie Knope"
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Wait a minute, this isn’t the championship cummerbund. This is some common cummerbund. And you’re not ***. You’re just some common bitch.",
+      "correctSeries": "Brooklyn nine-nine",
+      "character": "Captain Holt",
+      "options": [
+        "Dale Cooper",
+        "David Rose",
+        "Captain Holt",
+        "Michael"
+      ]
+    },
+    {
+      "id": 18,
+      "text": "***, good to see you. But if you’re here, who’s guarding Hades?",
+      "correctSeries": "Brooklyn nine-nine",
+      "character": "Captain Holt",
+      "options": [
+        "Donna Meagle",
+        "Nadja Demetriou",
+        "Giant",
+        "Captain Holt"
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Love, it sustains you. It’s like oatmeal.",
+      "correctSeries": "Brooklyn nine-nine",
+      "character": "Captain Holt",
+      "options": [
+        "April Ludgate",
+        "Aang",
+        "Professor Hubert J. Farnsworth",
+        "Captain Holt"
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Trying to get drunk enough to have sexual intercourse with a vegan. Why can’t I just think with my junk like a modern man?",
+      "correctSeries": "Brooklyn nine-nine",
+      "character": "Charles Boyle",
+      "options": [
+        "Fleabag",
+        "Charles Boyle",
+        "Iroh",
+        "Tahani Al-Jamil"
+      ]
+    },
+    {
+      "id": 21,
+      "text": "I got what I deserved. A VEGAN, A GLUTEN FREE, VEGAN!",
+      "correctSeries": "Brooklyn nine-nine",
+      "character": "Charles Boyle",
+      "options": [
+        "Charles Boyle",
+        "Midge Maisel",
+        "Joey Tribbiani",
+        "Jim Halpert"
+      ]
+    },
+    {
+      "id": 22,
+      "text": "The English language can not fully capture the depth and complexity of my thoughts, so I’m incorporating emojis into my speech to better express myself. Winky face.",
+      "correctSeries": "Brooklyn nine-nine",
+      "character": "Gina Linetti",
+      "options": [
+        "Kevin Malone",
+        "Monica Geller",
+        "Gina Linetti",
+        "Moira Rose"
+      ]
+    },
+    {
+      "id": 23,
+      "text": "Wait, first, let’s say a prayer. Dear Beyonce, Solange, Rihanna, someone cool that’s white, Cardi B, please bless this flush. A-women.",
+      "correctSeries": "Brooklyn nine-nine",
+      "character": "Gina Linetti",
+      "options": [
+        "Gina Linetti",
+        "Jason Mendoza",
+        "Michael",
+        "Derek"
+      ]
+    },
+    {
+      "id": 24,
+      "text": "OK, no hard feelings, but I hate you. Not joking. Bye.",
+      "correctSeries": "Brooklyn nine-nine",
+      "character": "Gina Linetti",
+      "options": [
+        "Azula",
+        "Gina Linetti",
+        "Leslie Knope",
+        "Michael"
+      ]
+    },
+    {
+      "id": 25,
+      "text": "If I die, turn my tweets into a book.",
+      "correctSeries": "Brooklyn nine-nine",
+      "character": "Gina Linetti",
+      "options": [
+        "Erin Quinn",
+        "Gina Linetti",
+        "Cabbages merchant",
+        "Hermes Conrad"
+      ]
+    },
+    {
+      "id": 26,
+      "text": "Do you know how many basic bitches would kill to have my personality?",
+      "correctSeries": "Brooklyn nine-nine",
+      "character": "Gina Linetti",
+      "options": [
+        "Gina Linetti",
+        "Iroh",
+        "Judge",
+        "Tinny Tim"
+      ]
+    },
+    {
+      "id": 27,
+      "text": "It’s ***’s phone. Leave me a voice mail. I won’t check it ’cause it’s not 1993.",
+      "correctSeries": "Brooklyn nine-nine",
+      "character": "Gina Linetti",
+      "options": [
+        "Azula",
+        "Fleabag",
+        "Gina Linetti",
+        "Martin"
+      ]
+    },
+    {
+      "id": 28,
+      "text": "The only thing I’m not good at is modesty, because I’m great at it.",
+      "correctSeries": "Brooklyn nine-nine",
+      "character": "Gina Linetti",
+      "options": [
+        "Donna Meagle",
+        "Tahani Al-Jamil",
+        "Gina Linetti",
+        "Kevin Malone"
+      ]
+    },
+    {
+      "id": 29,
+      "text": "You think you can just bully people, but you can’t. It’s not OK. I’m the bully around here. Ask anyone.",
+      "correctSeries": "Brooklyn nine-nine",
+      "character": "Gina Linetti",
+      "options": [
+        "Gina Linetti",
+        "Guillermo",
+        "Chris Treager",
+        "Meredith Palmer"
+      ]
+    },
+    {
+      "id": 30,
+      "text": "Title of your sex tape.",
+      "correctSeries": "Brooklyn nine-nine",
+      "character": "Jake Peralta",
+      "options": [
+        "Kevin Malone",
+        "Jake Peralta",
+        "David Rose",
+        "Erin Quinn"
+      ]
+    },
+    {
+      "id": 31,
+      "text": "Sarge, with all due respect, I am gonna completely ignore everything you just said.",
+      "correctSeries": "Brooklyn nine-nine",
+      "character": "Jake Peralta",
+      "options": [
+        "Michael Scott",
+        "Guillermo",
+        "Ryan Howard",
+        "Jake Peralta"
+      ]
+    },
+    {
+      "id": 32,
+      "text": "Cool, cool, cool, cool, cool. No doubt, no doubt, no doubt. Good rule. No sex. Good rule.",
+      "correctSeries": "Brooklyn nine-nine",
+      "character": "Jake Peralta",
+      "options": [
+        "The log lady",
+        "Leslie Knope",
+        "Jake Peralta",
+        "Prison Mike"
+      ]
+    },
+    {
+      "id": 33,
+      "text": "Fine, but in protest, I’m walking over there extremely slowly!",
+      "correctSeries": "Brooklyn nine-nine",
+      "character": "Jake Peralta",
+      "options": [
+        "Giant",
+        "Hermes Conrad",
+        "Jake Peralta",
+        "Tinny Tim"
+      ]
+    },
+    {
+      "id": 34,
+      "text": "I appreciate the offer, but I work best alone. Except when it comes to sex. Actually, sometimes including sex.",
+      "correctSeries": "Brooklyn nine-nine",
+      "character": "Jake Peralta",
+      "options": [
+        "Stanley Hudson",
+        "Aang",
+        "The priest",
+        "Jake Peralta"
+      ]
+    },
+    {
+      "id": 35,
+      "text": "I’m not totally useless. I can be used as a bad example.",
+      "correctSeries": "Brooklyn nine-nine",
+      "character": "Jake Peralta",
+      "options": [
+        "The log lady",
+        "Phoebe Buffay",
+        "Jake Peralta",
+        "Stevie"
+      ]
+    },
+    {
+      "id": 36,
+      "text": "I’m gonna go cry in the bathroom, peace out homies",
+      "correctSeries": "Brooklyn nine-nine",
+      "character": "Jake Peralta",
+      "options": [
+        "Johnny Rose",
+        "Nandor the Relentless",
+        "Guillermo",
+        "Jake Peralta"
+      ]
+    },
+    {
+      "id": 37,
+      "text": "A place where everybody knows your name is hell. You’re describing hell.",
+      "correctSeries": "Brooklyn nine-nine",
+      "character": "Rosa Diaz",
+      "options": [
+        "Martin",
+        "Rosa Diaz",
+        "Stevie",
+        "The Guide"
+      ]
+    },
+    {
+      "id": 38,
+      "text": "Anyone over the age of six celebrating a birthday should go to hell.",
+      "correctSeries": "Brooklyn nine-nine",
+      "character": "Rosa Diaz",
+      "options": [
+        "Orla McCool",
+        "Captain Zapp Brannigan",
+        "Rosa Diaz",
+        "Fleabag"
+      ]
+    },
+    {
+      "id": 39,
+      "text": "I’m fine at parties, I just stand in the middle of the room and don’t say anything.",
+      "correctSeries": "Brooklyn nine-nine",
+      "character": "Rosa Diaz",
+      "options": [
+        "Ross Geller",
+        "Rosa Diaz",
+        "The Baron",
+        "The Guide"
+      ]
+    },
+    {
+      "id": 40,
+      "text": "I’m a detective. I will detect.",
+      "correctSeries": "Brooklyn nine-nine",
+      "character": "Sergeant Terry Jeffords",
+      "options": [
+        "Sergeant Terry Jeffords",
+        "Oscar Martinez",
+        "Joey Tribbiani",
+        "Chris Treager"
+      ]
+    },
+    {
+      "id": 41,
+      "text": "Look, I wanted to be an individual but my ma wouldn’t let me.",
+      "correctSeries": "Derry Girls",
+      "character": "Erin Quinn",
+      "options": [
+        "Johnny Rose",
+        "Phoebe Buffay",
+        "Erin Quinn",
+        "Alexis Rose"
+      ]
+    },
+    {
+      "id": 42,
+      "text": "You can’t ring Childline every time your mother threatens to kill you.",
+      "correctSeries": "Derry Girls",
+      "character": "Michelle Mallon",
+      "options": [
+        "April Ludgate",
+        "Boo",
+        "Emperor Lrrr",
+        "Michelle Mallon"
+      ]
+    },
+    {
+      "id": 43,
+      "text": "I’m a big fan of the fandango.",
+      "correctSeries": "Derry Girls",
+      "character": "Michelle Mallon",
+      "options": [
+        "Phyllis Vance",
+        "Burt Macklin",
+        "Michelle Mallon",
+        "Andy Dwyer"
+      ]
+    },
+    {
+      "id": 44,
+      "text": "How many pieces of communion do you think you'd need to swallow to eat a whole Jesus?",
+      "correctSeries": "Derry Girls",
+      "character": "Orla McCool",
+      "options": [
+        "Philip J. Fry",
+        "Orla McCool",
+        "April Ludgate",
+        "David Rose"
+      ]
+    },
+    {
+      "id": 45,
+      "text": "I don’t smoke either, I just like meltin’ stuff.",
+      "correctSeries": "Derry Girls",
+      "character": "Orla McCool",
+      "options": [
+        "Orla McCool",
+        "Aang",
+        "The log lady",
+        "The Guide"
+      ]
+    },
+    {
+      "id": 46,
+      "text": "Squirrels are such arseholes.",
+      "correctSeries": "Derry Girls",
+      "character": "Orla McCool",
+      "options": [
+        "Judge",
+        "Michael Scott",
+        "Stevie",
+        "Orla McCool"
+      ]
+    },
+    {
+      "id": 47,
+      "text": "If anyone is feeling anxious, worried or maybe you just want a chat, please, please do not come crying to me.",
+      "correctSeries": "Derry Girls",
+      "character": "Sister Michael",
+      "options": [
+        "Sister Michael",
+        "Duke Silver",
+        "Captain Holt",
+        "God"
+      ]
+    },
+    {
+      "id": 48,
+      "text": "Sadly, I am unable to come on this one as I despise the French.",
+      "correctSeries": "Derry Girls",
+      "character": "Sister Michael",
+      "options": [
+        "Phoebe Buffay",
+        "Captain Zapp Brannigan",
+        "Sister Michael",
+        "Bender Rodriguez"
+      ]
+    },
+    {
+      "id": 49,
+      "text": "Part of the reason I became a nun, free accommodation.",
+      "correctSeries": "Derry Girls",
+      "character": "Sister Michael",
+      "options": [
+        "Nandor the Relentless",
+        "Giant",
+        "Sister Michael",
+        "Phyllis Vance"
+      ]
+    },
+    {
+      "id": 50,
+      "text": "The conflict here has led to so many terrible atrocities, and now we must add your play to that list.",
+      "correctSeries": "Derry Girls",
+      "character": "Sister Michael",
+      "options": [
+        "Dwight Schrute",
+        "Sister Michael",
+        "Andy Dwyer",
+        "Donna Meagle"
+      ]
+    },
+    {
+      "id": 51,
+      "text": "You will go far in life, Jenny, but you will not be well liked.",
+      "correctSeries": "Derry Girls",
+      "character": "Sister Michael",
+      "options": [
+        "The priest",
+        "Sister Michael",
+        "Sergeant Terry Jeffords",
+        "The log lady"
+      ]
+    },
+    {
+      "id": 52,
+      "text": "Well, I think it’s fair to say that we all just lost a bit of respect for you there, ***.",
+      "correctSeries": "Derry Girls",
+      "character": "Sister Michael",
+      "options": [
+        "Harry",
+        "Monica Geller",
+        "Sister Michael",
+        "Pam Beesly"
+      ]
+    },
+    {
+      "id": 53,
+      "text": "Of course, God doesn’t hate you. I’d say he’d be ambivalent towards you, at best, ***.",
+      "correctSeries": "Derry Girls",
+      "character": "Sister Michael",
+      "options": [
+        "Ron Swanson",
+        "Sister Michael",
+        "Giant",
+        "April Ludgate"
+      ]
+    },
+    {
+      "id": 54,
+      "text": "That’s the very reason why they put rubbers on the end of pencils … because people make mistakes.",
+      "correctSeries": "Fleabag",
+      "character": "Boo",
+      "options": [
+        "Kelly Kapoor",
+        "Katara",
+        "Boo",
+        "Sister Michael"
+      ]
+    },
+    {
+      "id": 55,
+      "text": "The only person I’d run through an airport for is you.",
+      "correctSeries": "Fleabag",
+      "character": "Claire",
+      "options": [
+        "Claire",
+        "Jake Peralta",
+        "Burt Macklin",
+        "Amy Santiago"
+      ]
+    },
+    {
+      "id": 56,
+      "text": "I look like a pencil.",
+      "correctSeries": "Fleabag",
+      "character": "Claire",
+      "options": [
+        "Claire",
+        "Janice",
+        "Tom Haverford",
+        "Erin Quinn"
+      ]
+    },
+    {
+      "id": 57,
+      "text": "Being proper and sweet and nice and pleasing is a fucking nightmare. It’s exhausting.",
+      "correctSeries": "Fleabag",
+      "character": "Fleabag",
+      "options": [
+        "Prison Mike",
+        "Fleabag",
+        "Ryan Howard",
+        "Rachel Green"
+      ]
+    },
+    {
+      "id": 58,
+      "text": "Don’t make me an optimist. You will ruin my life.",
+      "correctSeries": "Fleabag",
+      "character": "Fleabag",
+      "options": [
+        "Oscar Martinez",
+        "Orla McCool",
+        "Fleabag",
+        "Random Pawnee citizen"
+      ]
+    },
+    {
+      "id": 59,
+      "text": "I just think I want someone to tell me how to live my life, Father, because so far I think I’ve been getting it wrong.",
+      "correctSeries": "Fleabag",
+      "character": "Fleabag",
+      "options": [
+        "Cabbages merchant",
+        "Michelle Mallon",
+        "Dwight Schrute",
+        "Fleabag"
+      ]
+    },
+    {
+      "id": 60,
+      "text": "I took half an hour trying to look nice and I ended up looking amazing.",
+      "correctSeries": "Fleabag",
+      "character": "Fleabag",
+      "options": [
+        "God",
+        "Azula",
+        "Amy Wong",
+        "Fleabag"
+      ]
+    },
+    {
+      "id": 61,
+      "text": "I have a horrible feeling that I’m a greedy, perverted, selfish, apathetic, cynical, depraved, morally bankrupt woman who can’t even call herself a feminist.",
+      "correctSeries": "Fleabag",
+      "character": "Fleabag",
+      "options": [
+        "Fleabag",
+        "April Ludgate",
+        "Ann Perkins",
+        "Jim Halpert"
+      ]
+    },
+    {
+      "id": 62,
+      "text": "I don’t think you have to be alone to be lonely.",
+      "correctSeries": "Fleabag",
+      "character": "Fleabag",
+      "options": [
+        "Erin Quinn",
+        "Jean-Ralphio Saperstein",
+        "Professor Hubert J. Farnsworth",
+        "Fleabag"
+      ]
+    },
+    {
+      "id": 63,
+      "text": "Chic means boring. Don’t tell the French.",
+      "correctSeries": "Fleabag",
+      "character": "Fleabag",
+      "options": [
+        "Amy Wong",
+        "Fleabag",
+        "Chandler Bing",
+        "Gabe Lewis"
+      ]
+    },
+    {
+      "id": 64,
+      "text": "Maybe happiness isn’t what you believe, but who you believe.",
+      "correctSeries": "Fleabag",
+      "character": "Fleabag",
+      "options": [
+        "God",
+        "Fleabag",
+        "Rosa Diaz",
+        "Pam Beesly"
+      ]
+    },
+    {
+      "id": 65,
+      "text": "Hair is everything.",
+      "correctSeries": "Fleabag",
+      "character": "Fleabag",
+      "options": [
+        "Tom Haverford",
+        "Fleabag",
+        "Sister Michael",
+        "Laszlo Cravensworth"
+      ]
+    },
+    {
+      "id": 66,
+      "text": "I sometimes worry that I wouldn’t be such a feminist if I had bigger tits.",
+      "correctSeries": "Fleabag",
+      "character": "Fleabag",
+      "options": [
+        "Fleabag",
+        "Stevie",
+        "Kelly Kapoor",
+        "Jason Mendoza"
+      ]
+    },
+    {
+      "id": 67,
+      "text": "You know, the worst thing is that I fucking love you. I love you.",
+      "correctSeries": "Fleabag",
+      "character": "Fleabag",
+      "options": [
+        "Fleabag",
+        "Wirt",
+        "Craig Middlebrooks",
+        "Sokka"
+      ]
+    },
+    {
+      "id": 68,
+      "text": "Don’t make me hate you. Loving you is painful enough.",
+      "correctSeries": "Fleabag",
+      "character": "Harry",
+      "options": [
+        "Harry",
+        "Moira Rose",
+        "Michael",
+        "Philip J. Fry"
+      ]
+    },
+    {
+      "id": 69,
+      "text": "I’m not a bad guy. I just have a bad personality.",
+      "correctSeries": "Fleabag",
+      "character": "Martin",
+      "options": [
+        "Jean-Ralphio Saperstein",
+        "Chandler Bing",
+        "Martin",
+        "Angela Martin"
+      ]
+    },
+    {
+      "id": 70,
+      "text": "Why believe in something awful when you can believe in something wonderful?",
+      "correctSeries": "Fleabag",
+      "character": "The priest",
+      "options": [
+        "Judge",
+        "Burt Macklin",
+        "Amy Santiago",
+        "The priest"
+      ]
+    },
+    {
+      "id": 71,
+      "text": "It takes strength to know what’s right. And love isn’t something that weak people do. Being a romantic takes a hell of a lot of hope.",
+      "correctSeries": "Fleabag",
+      "character": "The priest",
+      "options": [
+        "Erin Quinn",
+        "Alexis Rose",
+        "Derek",
+        "The priest"
+      ]
+    },
+    {
+      "id": 72,
+      "text": "Celibacy is a lot less complicated than romantic relationships.",
+      "correctSeries": "Fleabag",
+      "character": "The priest",
+      "options": [
+        "Craig Middlebrooks",
+        "The priest",
+        "Derek",
+        "Azula"
+      ]
+    },
+    {
+      "id": 73,
+      "text": "It’ll pass.",
+      "correctSeries": "Fleabag",
+      "character": "The priest",
+      "options": [
+        "Ann Perkins",
+        "The priest",
+        "Katara",
+        "Colin Robinson"
+      ]
+    },
+    {
+      "id": 74,
+      "text": "I’m not great at the advice. Can I interest you in a sarcastic comment?",
       "correctSeries": "Friends",
-      "options": ["Friends", "The Office", "Parks and Recreation", "Arrested Development"],
-      "season": 5,
-      "episode": 14,
-      "character": "Phoebe Buffay"
+      "character": "Chandler Bing",
+      "options": [
+        "Ron Swanson",
+        "Leslie Knope",
+        "Chandler Bing",
+        "Giant"
+      ]
+    },
+    {
+      "id": 75,
+      "text": "I’m hopeless and awkward and desperate for love!",
+      "correctSeries": "Friends",
+      "character": "Chandler Bing",
+      "options": [
+        "Emperor Lrrr",
+        "Stevie",
+        "Aang",
+        "Chandler Bing"
+      ]
+    },
+    {
+      "id": 76,
+      "text": "Gum would be perfection.",
+      "correctSeries": "Friends",
+      "character": "Chandler Bing",
+      "options": [
+        "Chandler Bing",
+        "Tom Haverford",
+        "Harry",
+        "Aang"
+      ]
+    },
+    {
+      "id": 77,
+      "text": "What’s wrong with me? Ooh, don't open that door.",
+      "correctSeries": "Friends",
+      "character": "Chandler Bing",
+      "options": [
+        "Chandler Bing",
+        "Turanga Leela",
+        "Laszlo Cravensworth",
+        "Sergeant Terry Jeffords"
+      ]
+    },
+    {
+      "id": 78,
+      "text": "When I first meet somebody it’s usually panic, anxiety and a great deal of sweating.",
+      "correctSeries": "Friends",
+      "character": "Chandler Bing",
+      "options": [
+        "Chandler Bing",
+        "Jake Peralta",
+        "Orla McCool",
+        "Jason Mendoza"
+      ]
+    },
+    {
+      "id": 79,
+      "text": "I’m glad we’re having a rehearsal dinner. I rarely practice my meals before I eat.",
+      "correctSeries": "Friends",
+      "character": "Chandler Bing",
+      "options": [
+        "Sergeant Terry Jeffords",
+        "Chandler Bing",
+        "Derek",
+        "Prison Mike"
+      ]
+    },
+    {
+      "id": 80,
+      "text": "If you're not careful, you may not get married at all this year.",
+      "correctSeries": "Friends",
+      "character": "Chandler Bing",
+      "options": [
+        "Oscar Martinez",
+        "Joel Maisel",
+        "Wirt",
+        "Chandler Bing"
+      ]
+    },
+    {
+      "id": 81,
+      "text": "I’m sorry, it was a one-time thing. I was very drunk, and it was someone else’s subconscious.",
+      "correctSeries": "Friends",
+      "character": "Chandler Bing",
+      "options": [
+        "Michael",
+        "Midge Maisel",
+        "Chris Treager",
+        "Chandler Bing"
+      ]
+    },
+    {
+      "id": 82,
+      "text": "I had a very long, hard day.",
+      "correctSeries": "Friends",
+      "character": "Chandler Bing",
+      "options": [
+        "Prison Mike",
+        "Philip J. Fry",
+        "Ryan Howard",
+        "Chandler Bing"
+      ]
+    },
+    {
+      "id": 83,
+      "text": "Oh... my... God!",
+      "correctSeries": "Friends",
+      "character": "Janice",
+      "options": [
+        "Derek",
+        "Janice",
+        "Emperor Lrrr",
+        "Andy Dwyer"
+      ]
+    },
+    {
+      "id": 84,
+      "text": "How you doin’?",
+      "correctSeries": "Friends",
+      "character": "Joey Tribbiani",
+      "options": [
+        "Cabbages merchant",
+        "Joey Tribbiani",
+        "The log lady",
+        "David Rose"
+      ]
+    },
+    {
+      "id": 85,
+      "text": "You listen to me, okay? And I’m not just saying this because I’m your friend I’m saying it ‘cause it’s the truth. Your food is abysmal!",
+      "correctSeries": "Friends",
+      "character": "Joey Tribbiani",
+      "options": [
+        "The log lady",
+        "Joey Tribbiani",
+        "Colin Robinson",
+        "The Guide"
+      ]
+    },
+    {
+      "id": 86,
+      "text": "*** doesn’t share food!",
+      "correctSeries": "Friends",
+      "character": "Joey Tribbiani",
+      "options": [
+        "Joey Tribbiani",
+        "Dwight Schrute",
+        "Leslie Knope",
+        "The Guide"
+      ]
+    },
+    {
+      "id": 87,
+      "text": "I thought it’d be great, you know? Have some time alone with my thoughts ... turns out I don’t have as many thoughts as you’d think.",
+      "correctSeries": "Friends",
+      "character": "Joey Tribbiani",
+      "options": [
+        "Azula",
+        "Hermes Conrad",
+        "Joey Tribbiani",
+        "Chris Treager"
+      ]
+    },
+    {
+      "id": 88,
+      "text": "What’s not to like? Custard: good. Jam: good. Meat: good!",
+      "correctSeries": "Friends",
+      "character": "Joey Tribbiani",
+      "options": [
+        "Joey Tribbiani",
+        "The Baron",
+        "Prison Mike",
+        "Midge Maisel"
+      ]
+    },
+    {
+      "id": 89,
+      "text": "You hung up on the pizza place? I don’t hang up on your friends.",
+      "correctSeries": "Friends",
+      "character": "Joey Tribbiani",
+      "options": [
+        "Joey Tribbiani",
+        "Judge",
+        "Ron Swanson",
+        "Jim Halpert"
+      ]
+    },
+    {
+      "id": 90,
+      "text": "Could I BE wearing any more clothes?!",
+      "correctSeries": "Friends",
+      "character": "Joey Tribbiani",
+      "options": [
+        "Eleanor Shellstrop",
+        "Joey Tribbiani",
+        "Patrick",
+        "Harry"
+      ]
+    },
+    {
+      "id": 91,
+      "text": "She’s my friend and she needed help. If I had to, I’d pee on any one of you!",
+      "correctSeries": "Friends",
+      "character": "Joey Tribbiani",
+      "options": [
+        "Ben Wyatt",
+        "Joey Tribbiani",
+        "Colin Robinson",
+        "Aang"
+      ]
+    },
+    {
+      "id": 92,
+      "text": "Here come the meat sweats.",
+      "correctSeries": "Friends",
+      "character": "Joey Tribbiani",
+      "options": [
+        "Pam Beesly",
+        "Michael",
+        "Joey Tribbiani",
+        "Midge Maisel"
+      ]
+    },
+    {
+      "id": 93,
+      "text": "You can’t just give up. Is that what a dinosaur would do?",
+      "correctSeries": "Friends",
+      "character": "Joey Tribbiani",
+      "options": [
+        "Joey Tribbiani",
+        "Jean-Ralphio Saperstein",
+        "The Baron",
+        "Meredith Palmer"
+      ]
+    },
+    {
+      "id": 94,
+      "text": "You don’t own a TV? What’s all your furniture pointed at?",
+      "correctSeries": "Friends",
+      "character": "Joey Tribbiani",
+      "options": [
+        "The log lady",
+        "Ryan Howard",
+        "Joey Tribbiani",
+        "Craig Middlebrooks"
+      ]
+    },
+    {
+      "id": 95,
+      "text": "You’re a strange kind of grown-up.",
+      "correctSeries": "Friends",
+      "character": "Mike Hannigan",
+      "options": [
+        "Emperor Lrrr",
+        "Mike Hannigan",
+        "Sister Michael",
+        "Captain Zapp Brannigan"
+      ]
+    },
+    {
+      "id": 96,
+      "text": "Welcome to the real world. It sucks. You’re gonna love it.",
+      "correctSeries": "Friends",
+      "character": "Monica Geller",
+      "options": [
+        "Alexis Rose",
+        "Monica Geller",
+        "Giant",
+        "Sister Michael"
+      ]
+    },
+    {
+      "id": 97,
+      "text": "And I have to live with a boy!",
+      "correctSeries": "Friends",
+      "character": "Monica Geller",
+      "options": [
+        "Monica Geller",
+        "Gabe Lewis",
+        "Jake Peralta",
+        "Azula"
+      ]
+    },
+    {
+      "id": 98,
+      "text": "Now, I need you to be careful and efficient. And remember, if I am harsh with you, it is only because you’re doing it wrong.",
+      "correctSeries": "Friends",
+      "character": "Monica Geller",
+      "options": [
+        "Monica Geller",
+        "Boo",
+        "Gabe Lewis",
+        "Dr. John A. Zoidberg"
+      ]
+    },
+    {
+      "id": 99,
+      "text": "Relinquish is just a fancy word for lose.",
+      "correctSeries": "Friends",
+      "character": "Monica Geller",
+      "options": [
+        "Monica Geller",
+        "Captain Zapp Brannigan",
+        "The Guide",
+        "Moira Rose"
+      ]
+    },
+    {
+      "id": 100,
+      "text": "I KNOW!",
+      "correctSeries": "Friends",
+      "character": "Monica Geller",
+      "options": [
+        "Turanga Leela",
+        "Kelly Kapoor",
+        "Monica Geller",
+        "Iroh"
+      ]
+    },
+    {
+      "id": 101,
+      "text": "Is it me? Is it like I have some sort of beacon that only dogs and men with severe emotional problems can hear?",
+      "correctSeries": "Friends",
+      "character": "Monica Geller",
+      "options": [
+        "Ben Wyatt",
+        "Johnny Rose",
+        "Monica Geller",
+        "Tom Haverford"
+      ]
+    },
+    {
+      "id": 102,
+      "text": "I’ve got this uncontrollable need to please people.",
+      "correctSeries": "Friends",
+      "character": "Monica Geller",
+      "options": [
+        "Orla McCool",
+        "Monica Geller",
+        "Ben Wyatt",
+        "Nandor the Relentless"
+      ]
+    },
+    {
+      "id": 103,
+      "text": "It’s baby time. Pants off, ***.",
+      "correctSeries": "Friends",
+      "character": "Monica Geller",
+      "options": [
+        "Moira Rose",
+        "The Baron",
+        "Monica Geller",
+        "Michael"
+      ]
+    },
+    {
+      "id": 104,
+      "text": "I wish I could, but I don’t want to.",
+      "correctSeries": "Friends",
+      "character": "Phoebe Buffay",
+      "options": [
+        "Burt Macklin",
+        "Chris Treager",
+        "Dr. John A. Zoidberg",
+        "Phoebe Buffay"
+      ]
+    },
+    {
+      "id": 105,
+      "text": "I don’t even have a ‘pla.’",
+      "correctSeries": "Friends",
+      "character": "Phoebe Buffay",
+      "options": [
+        "Azula",
+        "Amy Santiago",
+        "Greg",
+        "Phoebe Buffay"
+      ]
+    },
+    {
+      "id": 106,
+      "text": "See? He’s her lobster.",
+      "correctSeries": "Friends",
+      "character": "Phoebe Buffay",
+      "options": [
+        "Johnny Rose",
+        "Burt Macklin",
+        "Tahani Al-Jamil",
+        "Phoebe Buffay"
+      ]
+    },
+    {
+      "id": 107,
+      "text": "I may play the fool at times, but I'm a little more than just a pretty blonde girl with an ass that won't quit.",
+      "correctSeries": "Friends",
+      "character": "Phoebe Buffay",
+      "options": [
+        "The Baron",
+        "Phoebe Buffay",
+        "David Rose",
+        "Martin"
+      ]
+    },
+    {
+      "id": 108,
+      "text": "Everybody looks so happy. I hate that.",
+      "correctSeries": "Friends",
+      "character": "Phoebe Buffay",
+      "options": [
+        "Giant",
+        "Phoebe Buffay",
+        "Captain Zapp Brannigan",
+        "Dale Cooper"
+      ]
+    },
+    {
+      "id": 109,
+      "text": "Something is wrong with the left phalange.",
+      "correctSeries": "Friends",
+      "character": "Phoebe Buffay",
+      "options": [
+        "Donna Meagle",
+        "Derek",
+        "Captain Holt",
+        "Phoebe Buffay"
+      ]
+    },
+    {
+      "id": 110,
+      "text": "Oh, come on, Will. Just take off your shirt and tell us.",
+      "correctSeries": "Friends",
+      "character": "Phoebe Buffay",
+      "options": [
+        "Professor Hubert J. Farnsworth",
+        "Derek",
+        "Dale Cooper",
+        "Phoebe Buffay"
+      ]
+    },
+    {
+      "id": 111,
+      "text": "Oh you like that? You should hear my phone number.",
+      "correctSeries": "Friends",
+      "character": "Phoebe Buffay",
+      "options": [
+        "Phoebe Buffay",
+        "Hermes Conrad",
+        "Duke Silver",
+        "Emperor Lrrr"
+      ]
+    },
+    {
+      "id": 112,
+      "text": "They don’t know that we know they know we know.",
+      "correctSeries": "Friends",
+      "character": "Phoebe Buffay",
+      "options": [
+        "Gina Linetti",
+        "Dr. John A. Zoidberg",
+        "Random Pawnee citizen",
+        "Phoebe Buffay"
+      ]
+    },
+    {
+      "id": 113,
+      "text": "No uterus, no opinion.",
+      "correctSeries": "Friends",
+      "character": "Rachel Green",
+      "options": [
+        "Iroh",
+        "Professor Hubert J. Farnsworth",
+        "Rosa Diaz",
+        "Rachel Green"
+      ]
+    },
+    {
+      "id": 114,
+      "text": "He’s so pretty, I want to cry.",
+      "correctSeries": "Friends",
+      "character": "Rachel Green",
+      "options": [
+        "Rachel Green",
+        "Gabe Lewis",
+        "Dr. John A. Zoidberg",
+        "Eleanor Shellstrop"
+      ]
+    },
+    {
+      "id": 115,
+      "text": "It’s like all of my life everyone has always told me you’re a shoe, you’re a shoe, you’re a shoe, you’re a shoe. And then today, I just stopped and I said, what if I don’t want to be a shoe? What if I want to be a purse, you know, or a hat?",
+      "correctSeries": "Friends",
+      "character": "Rachel Green",
+      "options": [
+        "Ron Swanson",
+        "Wirt",
+        "Aang",
+        "Rachel Green"
+      ]
+    },
+    {
+      "id": 116,
+      "text": "I’m gonna go get one of those job things.",
+      "correctSeries": "Friends",
+      "character": "Rachel Green",
+      "options": [
+        "Angela Martin",
+        "Stevie",
+        "Ann Perkins",
+        "Rachel Green"
+      ]
+    },
+    {
+      "id": 117,
+      "text": "Everyone I know is either getting married or getting pregnant or getting promoted, and I’m getting coffee! And it’s not even for me!",
+      "correctSeries": "Friends",
+      "character": "Rachel Green",
+      "options": [
+        "Rachel Green",
+        "Tahani Al-Jamil",
+        "Rosa Diaz",
+        "Prison Mike"
+      ]
+    },
+    {
+      "id": 118,
+      "text": "Well, maybe I don’t need your money. Wait, wait, I said maybe!",
+      "correctSeries": "Friends",
+      "character": "Rachel Green",
+      "options": [
+        "God",
+        "Michael Scott",
+        "Phyllis Vance",
+        "Rachel Green"
+      ]
+    },
+    {
+      "id": 119,
+      "text": "Oh I’m sorry. Did my back hurt your knife?",
+      "correctSeries": "Friends",
+      "character": "Rachel Green",
+      "options": [
+        "Oscar Martinez",
+        "Creed Bratton",
+        "Rosa Diaz",
+        "Rachel Green"
+      ]
+    },
+    {
+      "id": 120,
+      "text": "Today, it’s like there’s rock bottom, 50 feet of crap, then me.",
+      "correctSeries": "Friends",
+      "character": "Rachel Green",
+      "options": [
+        "Meredith Palmer",
+        "Sister Michael",
+        "Jason Mendoza",
+        "Rachel Green"
+      ]
+    },
+    {
+      "id": 121,
+      "text": "I got off the plane.",
+      "correctSeries": "Friends",
+      "character": "Rachel Green",
+      "options": [
+        "Dwight Schrute",
+        "Captain Zapp Brannigan",
+        "Creed Bratton",
+        "Rachel Green"
+      ]
+    },
+    {
+      "id": 122,
+      "text": "We were on a break!",
+      "correctSeries": "Friends",
+      "character": "Ross Geller",
+      "options": [
+        "Aang",
+        "Ross Geller",
+        "Judge",
+        "Pam Beesly"
+      ]
+    },
+    {
+      "id": 123,
+      "text": "Pivot!",
+      "correctSeries": "Friends",
+      "character": "Ross Geller",
+      "options": [
+        "Greg",
+        "Oscar Martinez",
+        "Chris Treager",
+        "Ross Geller"
+      ]
+    },
+    {
+      "id": 124,
+      "text": "I’m fine. Totally fine.",
+      "correctSeries": "Friends",
+      "character": "Ross Geller",
+      "options": [
+        "Aang",
+        "Duke Silver",
+        "Ross Geller",
+        "Gabe Lewis"
+      ]
+    },
+    {
+      "id": 125,
+      "text": "I’m the holiday armadillo!",
+      "correctSeries": "Friends",
+      "character": "Ross Geller",
+      "options": [
+        "Michael",
+        "Harry",
+        "Duke Silver",
+        "Ross Geller"
+      ]
+    },
+    {
+      "id": 126,
+      "text": "I honestly don’t know if I’m hungry or horny.",
+      "correctSeries": "Friends",
+      "character": "Ross Geller",
+      "options": [
+        "Bender Rodriguez",
+        "Charles Boyle",
+        "Wirt",
+        "Ross Geller"
+      ]
+    },
+    {
+      "id": 127,
+      "text": "I’m gonna go out on a limb and say no divorces in ‘99!",
+      "correctSeries": "Friends",
+      "character": "Ross Geller",
+      "options": [
+        "Harry",
+        "Joel Maisel",
+        "Dr. John A. Zoidberg",
+        "Ross Geller"
+      ]
+    },
+    {
+      "id": 128,
+      "text": "You threw my sandwich away? MY SANDWICH?",
+      "correctSeries": "Friends",
+      "character": "Ross Geller",
+      "options": [
+        "Jim Halpert",
+        "Gina Linetti",
+        "Ross Geller",
+        "Orla McCool"
+      ]
+    },
+    {
+      "id": 129,
+      "text": "Unagi is a state of total awareness.",
+      "correctSeries": "Friends",
+      "character": "Ross Geller",
+      "options": [
+        "Ann Perkins",
+        "Shawn",
+        "Philip J. Fry",
+        "Ross Geller"
+      ]
+    },
+    {
+      "id": 130,
+      "text": "You’re over me? When were you … under me?",
+      "correctSeries": "Friends",
+      "character": "Ross Geller",
+      "options": [
+        "Ross Geller",
+        "Craig Middlebrooks",
+        "Ryan Howard",
+        "Michael Scott"
+      ]
+    },
+    {
+      "id": 131,
+      "text": "No more falafel for you!",
+      "correctSeries": "Friends",
+      "character": "Ross Geller",
+      "options": [
+        "Ross Geller",
+        "Katara",
+        "Aang",
+        "Ryan Howard"
+      ]
+    },
+    {
+      "id": 132,
+      "text": "Finally, a uniform I'd be happy to be caught dead in!",
+      "correctSeries": "Futurama",
+      "character": "Amy Wong",
+      "options": [
+        "Amy Wong",
+        "Michael Scott",
+        "Jake Peralta",
+        "Boo"
+      ]
+    },
+    {
+      "id": 133,
+      "text": "I'm so embarrassed. I wish everybody else was dead.",
+      "correctSeries": "Futurama",
+      "character": "Bender Rodriguez",
+      "options": [
+        "Andy Dwyer",
+        "Bender Rodriguez",
+        "Michael",
+        "Stevie"
+      ]
+    },
+    {
+      "id": 134,
+      "text": "Bite my shiny metal ass!",
+      "correctSeries": "Futurama",
+      "character": "Bender Rodriguez",
+      "options": [
+        "Cabbages merchant",
+        "Bender Rodriguez",
+        "Ross Geller",
+        "Kevin Malone"
+      ]
+    },
+    {
+      "id": 135,
+      "text": "I got your distress call and came here as soon as I wanted to.",
+      "correctSeries": "Futurama",
+      "character": "Captain Zapp Brannigan",
+      "options": [
+        "The priest",
+        "Captain Zapp Brannigan",
+        "Derek",
+        "Michael Scott"
+      ]
+    },
+    {
+      "id": 136,
+      "text": "***, It's been years since medical school, so remind me. Disemboweling in your species: Fatal or non-fatal?",
+      "correctSeries": "Futurama",
+      "character": "Dr. John A. Zoidberg",
+      "options": [
+        "Dr. John A. Zoidberg",
+        "Ann Perkins",
+        "Aang",
+        "Cabbages merchant"
+      ]
+    },
+    {
+      "id": 137,
+      "text": "My Doctorate is in Art History",
+      "correctSeries": "Futurama",
+      "character": "Dr. John A. Zoidberg",
+      "options": [
+        "Dr. John A. Zoidberg",
+        "Alexis Rose",
+        "Rachel Green",
+        "Meredith Palmer"
+      ]
+    },
+    {
+      "id": 138,
+      "text": "Hooray!",
+      "correctSeries": "Futurama",
+      "character": "Dr. John A. Zoidberg",
+      "options": [
+        "Dwight Schrute",
+        "Dr. John A. Zoidberg",
+        "Ann Perkins",
+        "Michael Scott"
+      ]
+    },
+    {
+      "id": 139,
+      "text": "Why does Ross, the largest Friend, not simply eat the other five?",
+      "correctSeries": "Futurama",
+      "character": "Emperor Lrrr",
+      "options": [
+        "Harry",
+        "Emperor Lrrr",
+        "Midge Maisel",
+        "Erin Quinn"
+      ]
+    },
+    {
+      "id": 140,
+      "text": "When you do things right, people won’t be sure you’ve done anything at all.",
+      "correctSeries": "Futurama",
+      "character": "God",
+      "options": [
+        "God",
+        "Phyllis Vance",
+        "Donna Meagle",
+        "Harry"
+      ]
+    },
+    {
+      "id": 141,
+      "text": "If you ask me, It's mighty suspicious. I'm gonna call the police. Right after I flush some things.",
+      "correctSeries": "Futurama",
+      "character": "Hermes Conrad",
+      "options": [
+        "The priest",
+        "Alexis Rose",
+        "Hermes Conrad",
+        "Erin Quinn"
+      ]
+    },
+    {
+      "id": 142,
+      "text": "Valentine's Day is coming? Oh, crap - I forgot to get a girlfriend again.",
+      "correctSeries": "Futurama",
+      "character": "Philip J. Fry",
+      "options": [
+        "Burt Macklin",
+        "Philip J. Fry",
+        "Charles Boyle",
+        "Mike Hannigan"
+      ]
+    },
+    {
+      "id": 143,
+      "text": "Did everything just taste purple for a second?",
+      "correctSeries": "Futurama",
+      "character": "Philip J. Fry",
+      "options": [
+        "Philip J. Fry",
+        "The Guide",
+        "Nandor the Relentless",
+        "Guillermo"
+      ]
+    },
+    {
+      "id": 144,
+      "text": "Shut Up And Take My Money!",
+      "correctSeries": "Futurama",
+      "character": "Philip J. Fry",
+      "options": [
+        "Prison Mike",
+        "Midge Maisel",
+        "Philip J. Fry",
+        "Kelly Kapoor"
+      ]
+    },
+    {
+      "id": 145,
+      "text": "Now, now. There will be plenty of time to discuss your objections when and If you return.",
+      "correctSeries": "Futurama",
+      "character": "Professor Hubert J. Farnsworth",
+      "options": [
+        "April Ludgate",
+        "Chandler Bing",
+        "Professor Hubert J. Farnsworth",
+        "Creed Bratton"
+      ]
+    },
+    {
+      "id": 146,
+      "text": "Everyone, I have a very dramatic announcement, so anyone with a weak heart should leave now. Goodbye.",
+      "correctSeries": "Futurama",
+      "character": "Professor Hubert J. Farnsworth",
+      "options": [
+        "Professor Hubert J. Farnsworth",
+        "Captain Holt",
+        "Judge",
+        "Jim Halpert"
+      ]
+    },
+    {
+      "id": 147,
+      "text": "There's no scientific consensus that life is important.",
+      "correctSeries": "Futurama",
+      "character": "Professor Hubert J. Farnsworth",
+      "options": [
+        "The priest",
+        "Andy Dwyer",
+        "Professor Hubert J. Farnsworth",
+        "Derek"
+      ]
+    },
+    {
+      "id": 148,
+      "text": "I don't want to live on this planet anymore.",
+      "correctSeries": "Futurama",
+      "character": "Professor Hubert J. Farnsworth",
+      "options": [
+        "Leslie Knope",
+        "Professor Hubert J. Farnsworth",
+        "Michael Scott",
+        "Judge"
+      ]
+    },
+    {
+      "id": 149,
+      "text": "Sweet zombie Jesus!",
+      "correctSeries": "Futurama",
+      "character": "Professor Hubert J. Farnsworth",
+      "options": [
+        "Professor Hubert J. Farnsworth",
+        "Donna Meagle",
+        "Meredith Palmer",
+        "Joey Tribbiani"
+      ]
+    },
+    {
+      "id": 150,
+      "text": "Good news, everyone.",
+      "correctSeries": "Futurama",
+      "character": "Professor Hubert J. Farnsworth",
+      "options": [
+        "Martin",
+        "Jason Mendoza",
+        "Oscar Martinez",
+        "Professor Hubert J. Farnsworth"
+      ]
+    },
+    {
+      "id": 151,
+      "text": "You raised my hopes and dashed them quite expertly, Sir. Bravo!",
+      "correctSeries": "Futurama",
+      "character": "Tinny Tim",
+      "options": [
+        "Chandler Bing",
+        "Tinny Tim",
+        "Martin",
+        "Dale Cooper"
+      ]
+    },
+    {
+      "id": 152,
+      "text": "Well, you obviously won't listen to reason. So, I guess I'll listen to idiotic-ness and come with you.",
+      "correctSeries": "Futurama",
+      "character": "Turanga Leela",
+      "options": [
+        "The log lady",
+        "Meredith Palmer",
+        "Kevin Malone",
+        "Turanga Leela"
+      ]
+    },
+    {
+      "id": 153,
+      "text": "At the risk of sounding negative, No.",
+      "correctSeries": "Futurama",
+      "character": "Turanga Leela",
+      "options": [
+        "Charles Boyle",
+        "Turanga Leela",
+        "Jason Mendoza",
+        "The log lady"
+      ]
+    },
+    {
+      "id": 154,
+      "text": "Society is never gonna make any progress until we all learn to pretend to like each other.",
+      "correctSeries": "Futurama",
+      "character": "Turanga Leela",
+      "options": [
+        "Oscar Martinez",
+        "Turanga Leela",
+        "Iroh",
+        "Michelle Mallon"
+      ]
+    },
+    {
+      "id": 155,
+      "text": "Did you know that dinosaurs had big ears but everyone forgot 'cause dinosaur ears don't have bones?",
+      "correctSeries": "Over the garden wall",
+      "character": "Greg",
+      "options": [
+        "Phoebe Buffay",
+        "Colin Robinson",
+        "Greg",
+        "Guillermo"
+      ]
+    },
+    {
+      "id": 156,
+      "text": "Give up? I’ll never give up!",
+      "correctSeries": "Over the garden wall",
+      "character": "Greg",
+      "options": [
+        "Greg",
+        "Jean-Ralphio Saperstein",
+        "Oscar Martinez",
+        "Michelle Mallon"
+      ]
+    },
+    {
+      "id": 157,
+      "text": "We need to do our part to make the world a better place.",
+      "correctSeries": "Over the garden wall",
+      "character": "Greg",
+      "options": [
+        "Jean-Ralphio Saperstein",
+        "Stanley Hudson",
+        "Greg",
+        "Gabe Lewis"
+      ]
+    },
+    {
+      "id": 158,
+      "text": "Kitty! Kitty? Now, where did that frog named ‘Kitty’ go?",
+      "correctSeries": "Over the garden wall",
+      "character": "Greg",
+      "options": [
+        "Ben Wyatt",
+        "Greg",
+        "Turanga Leela",
+        "Gina Linetti"
+      ]
+    },
+    {
+      "id": 159,
+      "text": "***, you can do anything if you set your mind to it.",
+      "correctSeries": "Over the garden wall",
+      "character": "Greg",
+      "options": [
+        "Tom Haverford",
+        "Phoebe Buffay",
+        "Greg",
+        "Meredith Palmer"
+      ]
+    },
+    {
+      "id": 160,
+      "text": "Did you know that dinosaurs had big ears but everyone forgot 'cause dinosaur ears don't have bones?",
+      "correctSeries": "Over the garden wall",
+      "character": "Greg",
+      "options": [
+        "Greg",
+        "Janice",
+        "Patrick",
+        "Johnny Rose"
+      ]
+    },
+    {
+      "id": 161,
+      "text": "I don’t know much of anything anymore.",
+      "correctSeries": "Over the garden wall",
+      "character": "Wirt",
+      "options": [
+        "Chris Treager",
+        "Kelly Kapoor",
+        "Gabe Lewis",
+        "Wirt"
+      ]
+    },
+    {
+      "id": 162,
+      "text": "Get that frog out of your pants.",
+      "correctSeries": "Over the garden wall",
+      "character": "Wirt",
+      "options": [
+        "Alexis Rose",
+        "Azula",
+        "Wirt",
+        "Aang"
+      ]
+    },
+    {
+      "id": 163,
+      "text": "We’re still not any closer to getting home. I don’t know if we’ll ever get back home.",
+      "correctSeries": "Over the garden wall",
+      "character": "Wirt",
+      "options": [
+        "Boo",
+        "Rosa Diaz",
+        "Wirt",
+        "Patrick"
+      ]
+    },
+    {
+      "id": 164,
+      "text": "Augh, you’re not helping at all; why don’t you go play with your frog or something?",
+      "correctSeries": "Over the garden wall",
+      "character": "Wirt",
+      "options": [
+        "Janice",
+        "Harry",
+        "Fleabag",
+        "Wirt"
+      ]
+    },
+    {
+      "id": 165,
+      "text": "When they say 2% milk, I don't know what the other 98% is.",
+      "correctSeries": "Parks and Recreation",
+      "character": "Andy Dwyer",
+      "options": [
+        "Andy Dwyer",
+        "Philip J. Fry",
+        "Meredith Palmer",
+        "The priest"
+      ]
+    },
+    {
+      "id": 166,
+      "text": "When life gives you lemons, make lemonade. I read that one on a can of lemonade. I like to think it applies to life.",
+      "correctSeries": "Parks and Recreation",
+      "character": "Andy Dwyer",
+      "options": [
+        "Pam Beesly",
+        "Nadja Demetriou",
+        "Andy Dwyer",
+        "Rosa Diaz"
+      ]
+    },
+    {
+      "id": 167,
+      "text": "When I was a baby, my head was so big, scientists did experiments on me.",
+      "correctSeries": "Parks and Recreation",
+      "character": "Andy Dwyer",
+      "options": [
+        "Charles Boyle",
+        "Michael",
+        "Andy Dwyer",
+        "Janice"
+      ]
+    },
+    {
+      "id": 168,
+      "text": "I tried to make ramen in the coffee pot and I broke everything.",
+      "correctSeries": "Parks and Recreation",
+      "character": "Andy Dwyer",
+      "options": [
+        "Jake Peralta",
+        "Andy Dwyer",
+        "The Baron",
+        "Nandor the Relentless"
+      ]
+    },
+    {
+      "id": 169,
+      "text": "Farts and poop and love and stuff. Macaroni salad.",
+      "correctSeries": "Parks and Recreation",
+      "character": "Andy Dwyer",
+      "options": [
+        "Azula",
+        "Andy Dwyer",
+        "Michelle Mallon",
+        "Oscar Martinez"
+      ]
+    },
+    {
+      "id": 170,
+      "text": "I have no idea what I'm doing, but I know I'm doing it well.",
+      "correctSeries": "Parks and Recreation",
+      "character": "Andy Dwyer",
+      "options": [
+        "Fleabag",
+        "Andy Dwyer",
+        "Martin",
+        "Cabbages merchant"
+      ]
+    },
+    {
+      "id": 171,
+      "text": "All my favorite foods have butter on them. Pancakes, toast, popcorn, grapes *GASP*...butter is my favorite food.",
+      "correctSeries": "Parks and Recreation",
+      "character": "Andy Dwyer",
+      "options": [
+        "Tahani Al-Jamil",
+        "Jason Mendoza",
+        "Orla McCool",
+        "Andy Dwyer"
+      ]
+    },
+    {
+      "id": 172,
+      "text": "I typed your symptoms into the thing up here, and it says you could have network connectivity problems.",
+      "correctSeries": "Parks and Recreation",
+      "character": "Andy Dwyer",
+      "options": [
+        "Meredith Palmer",
+        "Ryan Howard",
+        "Andy Dwyer",
+        "The Guide"
+      ]
+    },
+    {
+      "id": 173,
+      "text": "They're old people. They eat, they sleep, they complain. Oh my god, I wanna be an old person.",
+      "correctSeries": "Parks and Recreation",
+      "character": "Andy Dwyer",
+      "options": [
+        "Boo",
+        "Andy Dwyer",
+        "Alexis Rose",
+        "Judge"
+      ]
+    },
+    {
+      "id": 174,
+      "text": "Jogging is the worst! I know it keeps you healthy, but god, at what cost?",
+      "correctSeries": "Parks and Recreation",
+      "character": "Ann Perkins",
+      "options": [
+        "Captain Zapp Brannigan",
+        "Ann Perkins",
+        "Janice",
+        "Tahani Al-Jamil"
+      ]
+    },
+    {
+      "id": 175,
+      "text": "I wanted to make fun of stupid people while I get drunk. My two true passions.",
+      "correctSeries": "Parks and Recreation",
+      "character": "April Ludgate",
+      "options": [
+        "Moira Rose",
+        "April Ludgate",
+        "Derek",
+        "Giant"
+      ]
+    },
+    {
+      "id": 176,
+      "text": "Cats and dogs should be rewarded for not being people. I hate people.",
+      "correctSeries": "Parks and Recreation",
+      "character": "April Ludgate",
+      "options": [
+        "Creed Bratton",
+        "Joey Tribbiani",
+        "Orla McCool",
+        "April Ludgate"
+      ]
+    },
+    {
+      "id": 177,
+      "text": "Bababooey.",
+      "correctSeries": "Parks and Recreation",
+      "character": "Ben Wyatt",
+      "options": [
+        "Jason Mendoza",
+        "Emperor Lrrr",
+        "Ben Wyatt",
+        "Meredith Palmer"
+      ]
+    },
+    {
+      "id": 178,
+      "text": "Do you think a depressed person could make this?",
+      "correctSeries": "Parks and Recreation",
+      "character": "Ben Wyatt",
+      "options": [
+        "Ben Wyatt",
+        "Wirt",
+        "The log lady",
+        "Ryan Howard"
+      ]
+    },
+    {
+      "id": 179,
+      "text": "Have you guys seen Hitler?",
+      "correctSeries": "Parks and Recreation",
+      "character": "Burt Macklin",
+      "options": [
+        "Burt Macklin",
+        "Erin Quinn",
+        "Cabbages merchant",
+        "Creed Bratton"
+      ]
+    },
+    {
+      "id": 180,
+      "text": "Stop… pooping!",
+      "correctSeries": "Parks and Recreation",
+      "character": "Chris Treager",
+      "options": [
+        "Emperor Lrrr",
+        "Chris Treager",
+        "Stevie",
+        "Eleanor Shellstrop"
+      ]
+    },
+    {
+      "id": 181,
+      "text": "Oh, I have a medical condition, alright. It's called CARING TOO MUCH! And it's INCURABLE!",
+      "correctSeries": "Parks and Recreation",
+      "character": "Craig Middlebrooks",
+      "options": [
+        "Craig Middlebrooks",
+        "David Rose",
+        "Amy Santiago",
+        "Johnny Rose"
+      ]
+    },
+    {
+      "id": 182,
+      "text": "I have several men in rotation. One's waiting for me in the car. Don't worry, I rolled the window down for him.",
+      "correctSeries": "Parks and Recreation",
+      "character": "Donna Meagle",
+      "options": [
+        "Donna Meagle",
+        "Ross Geller",
+        "Jake Peralta",
+        "Sergeant Terry Jeffords"
+      ]
+    },
+    {
+      "id": 183,
+      "text": "A smooth and silky evening to you all. On nights like this, when the cold winds blow, and the air is awash in the swirling eddies of our dreams, come with me and find safe haven… in a warm bathtub full of my jazz.",
+      "correctSeries": "Parks and Recreation",
+      "character": "Duke Silver",
+      "options": [
+        "David Rose",
+        "Duke Silver",
+        "Joel Maisel",
+        "Sergeant Terry Jeffords"
+      ]
+    },
+    {
+      "id": 184,
+      "text": "Yesterday, if you would have asked me, I would have said no, but thank god my grandfather just died, so I am aflushed with cash!",
+      "correctSeries": "Parks and Recreation",
+      "character": "Jean-Ralphio Saperstein",
+      "options": [
+        "Fleabag",
+        "Oscar Martinez",
+        "Philip J. Fry",
+        "Jean-Ralphio Saperstein"
+      ]
+    },
+    {
+      "id": 185,
+      "text": "Guys love it when you can show them you're better than they are at something they love.",
+      "correctSeries": "Parks and Recreation",
+      "character": "Leslie Knope",
+      "options": [
+        "Leslie Knope",
+        "Philip J. Fry",
+        "Rosa Diaz",
+        "Michelle Mallon"
+      ]
+    },
+    {
+      "id": 186,
+      "text": "We need to remember what's important in life: friends, waffles, work. Or waffles, friends, work. Doesn't matter, but work is third.",
+      "correctSeries": "Parks and Recreation",
+      "character": "Leslie Knope",
+      "options": [
+        "Hermes Conrad",
+        "Nadja Demetriou",
+        "Professor Hubert J. Farnsworth",
+        "Leslie Knope"
+      ]
+    },
+    {
+      "id": 187,
+      "text": "I just slept seven hours, which is twice as long as I usually sleep, so I'm a little disoriented.",
+      "correctSeries": "Parks and Recreation",
+      "character": "Leslie Knope",
+      "options": [
+        "The Guide",
+        "Leslie Knope",
+        "Tinny Tim",
+        "Rachel Green"
+      ]
+    },
+    {
+      "id": 188,
+      "text": "I found a sandwich in one of your parks, and I want to know why it didn't have mayonnaise!",
+      "correctSeries": "Parks and Recreation",
+      "character": "Random Pawnee citizen",
+      "options": [
+        "Random Pawnee citizen",
+        "Oscar Martinez",
+        "Dale Cooper",
+        "Gina Linetti"
+      ]
+    },
+    {
+      "id": 189,
+      "text": "If there were more food and fewer people, this would be a perfect party.",
+      "correctSeries": "Parks and Recreation",
+      "character": "Ron Swanson",
+      "options": [
+        "Ron Swanson",
+        "Angela Martin",
+        "Creed Bratton",
+        "Colin Robinson"
+      ]
+    },
+    {
+      "id": 190,
+      "text": "I like saying no. It lowers their enthusiasm.",
+      "correctSeries": "Parks and Recreation",
+      "character": "Ron Swanson",
+      "options": [
+        "Oscar Martinez",
+        "Joel Maisel",
+        "Michael Scott",
+        "Ron Swanson"
+      ]
+    },
+    {
+      "id": 191,
+      "text": "There's only one thing I hate more than lying: skim milk. Which is water that's lying about being milk.",
+      "correctSeries": "Parks and Recreation",
+      "character": "Ron Swanson",
+      "options": [
+        "Tahani Al-Jamil",
+        "Turanga Leela",
+        "Greg",
+        "Ron Swanson"
+      ]
+    },
+    {
+      "id": 192,
+      "text": "If you don't believe in love, what's the point of living?",
+      "correctSeries": "Parks and Recreation",
+      "character": "Ron Swanson",
+      "options": [
+        "Dr. John A. Zoidberg",
+        "Wirt",
+        "Ron Swanson",
+        "Turanga Leela"
+      ]
+    },
+    {
+      "id": 193,
+      "text": "Strippers do nothing for me… but I will take a free breakfast buffet anytime, anyplace.",
+      "correctSeries": "Parks and Recreation",
+      "character": "Ron Swanson",
+      "options": [
+        "Ron Swanson",
+        "The Baron",
+        "Captain Zapp Brannigan",
+        "The Guide"
+      ]
+    },
+    {
+      "id": 194,
+      "text": "I once worked with a guy for three years and never learned his name. Best friend I ever had. We still never speak sometimes.",
+      "correctSeries": "Parks and Recreation",
+      "character": "Ron Swanson",
+      "options": [
+        "Laszlo Cravensworth",
+        "Dr. John A. Zoidberg",
+        "Kevin Malone",
+        "Ron Swanson"
+      ]
+    },
+    {
+      "id": 195,
+      "text": "I am going to consume all of this at the same time because I am a free American.",
+      "correctSeries": "Parks and Recreation",
+      "character": "Ron Swanson",
+      "options": [
+        "Jim Halpert",
+        "Captain Zapp Brannigan",
+        "Orla McCool",
+        "Ron Swanson"
+      ]
+    },
+    {
+      "id": 196,
+      "text": "What's it like to stare into the eye of Satan's butthole?",
+      "correctSeries": "Parks and Recreation",
+      "character": "Ron Swanson",
+      "options": [
+        "Fleabag",
+        "Jim Halpert",
+        "Ron Swanson",
+        "Philip J. Fry"
+      ]
+    },
+    {
+      "id": 197,
+      "text": "There has never been a sadness that can't be cured by breakfast food.",
+      "correctSeries": "Parks and Recreation",
+      "character": "Ron Swanson",
+      "options": [
+        "Kevin Malone",
+        "Amy Wong",
+        "Derek",
+        "Ron Swanson"
+      ]
+    },
+    {
+      "id": 198,
+      "text": "Any dog under 50 pounds is a cat, and cats are pointless.",
+      "correctSeries": "Parks and Recreation",
+      "character": "Ron Swanson",
+      "options": [
+        "Ron Swanson",
+        "Alexis Rose",
+        "The Baron",
+        "Dr. John A. Zoidberg"
+      ]
+    },
+    {
+      "id": 199,
+      "text": "Just give me all the bacon and eggs you have. Wait, wait. I worry what you just heard was, 'Give me a lot of bacon and eggs.' What I said was, 'Give me all the bacon and eggs you have.' Do you understand?",
+      "correctSeries": "Parks and Recreation",
+      "character": "Ron Swanson",
+      "options": [
+        "Phyllis Vance",
+        "Amy Santiago",
+        "Ron Swanson",
+        "Janice"
+      ]
+    },
+    {
+      "id": 200,
+      "text": "Never half-ass two things. Whole-ass one thing.",
+      "correctSeries": "Parks and Recreation",
+      "character": "Ron Swanson",
+      "options": [
+        "Captain Zapp Brannigan",
+        "Dr. John A. Zoidberg",
+        "The Guide",
+        "Ron Swanson"
+      ]
+    },
+    {
+      "id": 201,
+      "text": "I'm like an elephant, okay? If I walk into a room, it's like, okay, he's in there.",
+      "correctSeries": "Parks and Recreation",
+      "character": "Tom Haverford",
+      "options": [
+        "Tom Haverford",
+        "Monica Geller",
+        "David Rose",
+        "Phoebe Buffay"
+      ]
+    },
+    {
+      "id": 202,
+      "text": "One time my refrigerator stopped working; I didn't know what to do. I just moved.",
+      "correctSeries": "Parks and Recreation",
+      "character": "Tom Haverford",
+      "options": [
+        "Jim Halpert",
+        "Judge",
+        "Tom Haverford",
+        "Captain Zapp Brannigan"
+      ]
+    },
+    {
+      "id": 203,
+      "text": "I don’t skate through life, ***. I walk through life. In really nice shoes.",
+      "correctSeries": "Schitt's Creek",
+      "character": "Alexis Rose",
+      "options": [
+        "Alexis Rose",
+        "Monica Geller",
+        "Rachel Green",
+        "Chris Treager"
+      ]
+    },
+    {
+      "id": 204,
+      "text": "I miss being surrounded by loose acquiantances who think that I’m funny, and smart, and charming.",
+      "correctSeries": "Schitt's Creek",
+      "character": "Alexis Rose",
+      "options": [
+        "April Ludgate",
+        "Ron Swanson",
+        "Alexis Rose",
+        "Dale Cooper"
+      ]
+    },
+    {
+      "id": 205,
+      "text": "Anyway, so you’ve been burned a couple times. Um, have we met? I’ve been burned so many times I’m like the human equivalent of the inside of a roasted marshmallow.",
+      "correctSeries": "Schitt's Creek",
+      "character": "David Rose",
+      "options": [
+        "David Rose",
+        "Giant",
+        "Duke Silver",
+        "Colin Robinson"
+      ]
+    },
+    {
+      "id": 206,
+      "text": "Would we call it pretentious or... Timeless?",
+      "correctSeries": "Schitt's Creek",
+      "character": "David Rose",
+      "options": [
+        "Wirt",
+        "Bender Rodriguez",
+        "David Rose",
+        "Michael"
+      ]
+    },
+    {
+      "id": 207,
+      "text": "I could not be more at one with nature. I do Coachella every year.",
+      "correctSeries": "Schitt's Creek",
+      "character": "David Rose",
+      "options": [
+        "Creed Bratton",
+        "Iroh",
+        "Nadja Demetriou",
+        "David Rose"
+      ]
+    },
+    {
+      "id": 208,
+      "text": "In case you didn’t know, I’m wildly popular. Some might even venture to call me beloved.",
+      "correctSeries": "Schitt's Creek",
+      "character": "David Rose",
+      "options": [
+        "David Rose",
+        "Charles Boyle",
+        "Iroh",
+        "Giant"
+      ]
+    },
+    {
+      "id": 209,
+      "text": "I’m trying very hard not to connect with people right now.",
+      "correctSeries": "Schitt's Creek",
+      "character": "David Rose",
+      "options": [
+        "David Rose",
+        "Captain Zapp Brannigan",
+        "Gabe Lewis",
+        "Azula"
+      ]
+    },
+    {
+      "id": 210,
+      "text": "Wait, one pizza? What is this? Les Mis?",
+      "correctSeries": "Schitt's Creek",
+      "character": "David Rose",
+      "options": [
+        "Shawn",
+        "Gina Linetti",
+        "Judge",
+        "David Rose"
+      ]
+    },
+    {
+      "id": 211,
+      "text": "Like Beyoncé, I excel as a solo artist.",
+      "correctSeries": "Schitt's Creek",
+      "character": "David Rose",
+      "options": [
+        "David Rose",
+        "God",
+        "Stanley Hudson",
+        "Michael"
+      ]
+    },
+    {
+      "id": 212,
+      "text": "I plan on popping a pill, crying a bit, and falling asleep early.",
+      "correctSeries": "Schitt's Creek",
+      "character": "David Rose",
+      "options": [
+        "Bender Rodriguez",
+        "Turanga Leela",
+        "David Rose",
+        "Angela Martin"
+      ]
+    },
+    {
+      "id": 213,
+      "text": "Oh, look at ***. Smart enough to get that joke, but not smart enough to stop wearing sweaters in the middle of summer.",
+      "correctSeries": "Schitt's Creek",
+      "character": "Johnny Rose",
+      "options": [
+        "Johnny Rose",
+        "Derek",
+        "Gabe Lewis",
+        "Joel Maisel"
+      ]
+    },
+    {
+      "id": 214,
+      "text": "I don’t want to be taken advantage of because I’m overdressed.",
+      "correctSeries": "Schitt's Creek",
+      "character": "Johnny Rose",
+      "options": [
+        "Sister Michael",
+        "Giant",
+        "Emperor Lrrr",
+        "Johnny Rose"
+      ]
+    },
+    {
+      "id": 215,
+      "text": "Tweet us on Facebook.",
+      "correctSeries": "Schitt's Creek",
+      "character": "Johnny Rose",
+      "options": [
+        "The Guide",
+        "Leslie Knope",
+        "Johnny Rose",
+        "Midge Maisel"
+      ]
+    },
+    {
+      "id": 216,
+      "text": "What you did was impulsive, capricious, and melodramatic. But it was also wrong.",
+      "correctSeries": "Schitt's Creek",
+      "character": "Moira Rose",
+      "options": [
+        "Sister Michael",
+        "Sergeant Terry Jeffords",
+        "Moira Rose",
+        "Jim Halpert"
+      ]
+    },
+    {
+      "id": 217,
+      "text": "Never let the bastards get you down!",
+      "correctSeries": "Schitt's Creek",
+      "character": "Moira Rose",
+      "options": [
+        "Moira Rose",
+        "Midge Maisel",
+        "Fleabag",
+        "Sergeant Terry Jeffords"
+      ]
+    },
+    {
+      "id": 218,
+      "text": "This wine is aw-ful! Give me another glass.",
+      "correctSeries": "Schitt's Creek",
+      "character": "Moira Rose",
+      "options": [
+        "The priest",
+        "Erin Quinn",
+        "Gabe Lewis",
+        "Moira Rose"
+      ]
+    },
+    {
+      "id": 219,
+      "text": "I would be pleased to RSVP as... Pending.",
+      "correctSeries": "Schitt's Creek",
+      "character": "Moira Rose",
+      "options": [
+        "Kelly Kapoor",
+        "Moira Rose",
+        "Mike Hannigan",
+        "April Ludgate"
+      ]
+    },
+    {
+      "id": 220,
+      "text": "One must champion oneself and say... I am ready for this.",
+      "correctSeries": "Schitt's Creek",
+      "character": "Moira Rose",
+      "options": [
+        "Stanley Hudson",
+        "Captain Zapp Brannigan",
+        "Professor Hubert J. Farnsworth",
+        "Moira Rose"
+      ]
+    },
+    {
+      "id": 221,
+      "text": "Let’s go. I’ve had enough waking hours for one day.",
+      "correctSeries": "Schitt's Creek",
+      "character": "Moira Rose",
+      "options": [
+        "Professor Hubert J. Farnsworth",
+        "Rosa Diaz",
+        "Tom Haverford",
+        "Moira Rose"
+      ]
+    },
+    {
+      "id": 222,
+      "text": "Politics 101, ***. When you have limited resources, your best course of action is to create a stir. It’s exciting. It’s fun. It’s like that episode of Sunrise Bay when I stole my own bébé.",
+      "correctSeries": "Schitt's Creek",
+      "character": "Moira Rose",
+      "options": [
+        "Duke Silver",
+        "Michael",
+        "Phyllis Vance",
+        "Moira Rose"
+      ]
+    },
+    {
+      "id": 223,
+      "text": "Oh, someone has to hold it together. There’s a time and a place for sentimentality, and your only son’s wedding day is hardly the moment.",
+      "correctSeries": "Schitt's Creek",
+      "character": "Moira Rose",
+      "options": [
+        "Leslie Knope",
+        "Giant",
+        "Moira Rose",
+        "Joel Maisel"
+      ]
+    },
+    {
+      "id": 224,
+      "text": "You have to stop watching Notting Hill. It’s not helpful for our relationship.",
+      "correctSeries": "Schitt's Creek",
+      "character": "Patrick",
+      "options": [
+        "Martin",
+        "Michelle Mallon",
+        "Patrick",
+        "Guillermo"
+      ]
+    },
+    {
+      "id": 225,
+      "text": "I’ve spent most of my life not knowing what right was supposed to feel like, and then I met you. And everything changed. You make me feel right.",
+      "correctSeries": "Schitt's Creek",
+      "character": "Patrick",
+      "options": [
+        "Giant",
+        "Patrick",
+        "Ron Swanson",
+        "Tinny Tim"
+      ]
+    },
+    {
+      "id": 226,
+      "text": "I’m incapable of faking sincerity.",
+      "correctSeries": "Schitt's Creek",
+      "character": "Stevie",
+      "options": [
+        "Stevie",
+        "God",
+        "Jason Mendoza",
+        "Rachel Green"
+      ]
+    },
+    {
+      "id": 227,
+      "text": "I wasn't technically designed for this... But to be fair, I wasn't technically designed for anything.",
+      "correctSeries": "The good place",
+      "character": "Derek",
+      "options": [
+        "Derek",
+        "Iroh",
+        "Ross Geller",
+        "Pam Beesly"
+      ]
+    },
+    {
+      "id": 228,
+      "text": "I'll tell you, but it doesn't make me look great, so don't judge me.",
+      "correctSeries": "The good place",
+      "character": "Eleanor Shellstrop",
+      "options": [
+        "Eleanor Shellstrop",
+        "Boo",
+        "Sister Michael",
+        "Tinny Tim"
+      ]
+    },
+    {
+      "id": 229,
+      "text": "More guys should be bi. It's 2018. It's like, get over yourselves.",
+      "correctSeries": "The good place",
+      "character": "Eleanor Shellstrop",
+      "options": [
+        "Ryan Howard",
+        "Craig Middlebrooks",
+        "Orla McCool",
+        "Eleanor Shellstrop"
+      ]
+    },
+    {
+      "id": 230,
+      "text": "Scared is the best way to be horny.",
+      "correctSeries": "The good place",
+      "character": "Eleanor Shellstrop",
+      "options": [
+        "Moira Rose",
+        "Ryan Howard",
+        "The Baron",
+        "Eleanor Shellstrop"
+      ]
+    },
+    {
+      "id": 231,
+      "text": "I am gonna go punch a wall with my head. I will meet up with you later.",
+      "correctSeries": "The good place",
+      "character": "Eleanor Shellstrop",
+      "options": [
+        "Philip J. Fry",
+        "Michael Scott",
+        "Ron Swanson",
+        "Eleanor Shellstrop"
+      ]
+    },
+    {
+      "id": 232,
+      "text": "I wasn't a failed DJ — I was pre-successful.",
+      "correctSeries": "The good place",
+      "character": "Jason Mendoza",
+      "options": [
+        "Guillermo",
+        "Jason Mendoza",
+        "Michael Scott",
+        "Orla McCool"
+      ]
+    },
+    {
+      "id": 233,
+      "text": "I am too young to die and too old to eat off the kids' menu! What a stupid age I am!",
+      "correctSeries": "The good place",
+      "character": "Jason Mendoza",
+      "options": [
+        "Midge Maisel",
+        "Dr. John A. Zoidberg",
+        "Jason Mendoza",
+        "Bender Rodriguez"
+      ]
+    },
+    {
+      "id": 234,
+      "text": "If you are devil, how come you are not wearing Prada?",
+      "correctSeries": "The good place",
+      "character": "Jason Mendoza",
+      "options": [
+        "Leslie Knope",
+        "Katara",
+        "Erin Quinn",
+        "Jason Mendoza"
+      ]
+    },
+    {
+      "id": 235,
+      "text": "I have no idea what's going on, but everyone else is talking and I should too.",
+      "correctSeries": "The good place",
+      "character": "Jason Mendoza",
+      "options": [
+        "Ben Wyatt",
+        "Jason Mendoza",
+        "Colin Robinson",
+        "Gabe Lewis"
+      ]
+    },
+    {
+      "id": 236,
+      "text": "Every time I had a problem, I threw a Molotov cocktail, and boom, right way, I had a new problem.",
+      "correctSeries": "The good place",
+      "character": "Jason Mendoza",
+      "options": [
+        "Jason Mendoza",
+        "David Rose",
+        "Gabe Lewis",
+        "The Baron"
+      ]
+    },
+    {
+      "id": 237,
+      "text": "Earth is cancelled.",
+      "correctSeries": "The good place",
+      "character": "Judge",
+      "options": [
+        "Burt Macklin",
+        "Captain Zapp Brannigan",
+        "Judge",
+        "Harry"
+      ]
+    },
+    {
+      "id": 238,
+      "text": "I feel like Friends in Season 8. Out of ideas and forcing Joey and Rachel together, even though it made no sense.",
+      "correctSeries": "The good place",
+      "character": "Michael",
+      "options": [
+        "Michael",
+        "Iroh",
+        "Mike Hannigan",
+        "Stevie"
+      ]
+    },
+    {
+      "id": 239,
+      "text": "Birth is a curse, and existence is a prison.",
+      "correctSeries": "The good place",
+      "character": "Michael",
+      "options": [
+        "Gina Linetti",
+        "Emperor Lrrr",
+        "Patrick",
+        "Michael"
+      ]
+    },
+    {
+      "id": 240,
+      "text": "You will be the face of the operation, and I'll be the mastermind behind the scenes. Like Cyrano de Bergerac. Like Kris Jenner.",
+      "correctSeries": "The good place",
+      "character": "Michael",
+      "options": [
+        "Andy Dwyer",
+        "Moira Rose",
+        "Giant",
+        "Michael"
+      ]
+    },
+    {
+      "id": 241,
+      "text": "I forgot how needy humans are.",
+      "correctSeries": "The good place",
+      "character": "Shawn",
+      "options": [
+        "Mike Hannigan",
+        "Shawn",
+        "Meredith Palmer",
+        "Stevie"
+      ]
+    },
+    {
+      "id": 242,
+      "text": "Oh, he is from Florida? Yeah, he belongs in The Bad Place.",
+      "correctSeries": "The good place",
+      "character": "Shawn",
+      "options": [
+        "Gabe Lewis",
+        "Captain Holt",
+        "Shawn",
+        "Tinny Tim"
+      ]
+    },
+    {
+      "id": 243,
+      "text": "Fair is the stupidest word humans ever invented, except for staycation.",
+      "correctSeries": "The good place",
+      "character": "Shawn",
+      "options": [
+        "Dwight Schrute",
+        "Chris Treager",
+        "Kelly Kapoor",
+        "Shawn"
+      ]
+    },
+    {
+      "id": 244,
+      "text": "I haven't been this upset since my good friend Taylor was rudely upstaged by my other friend Kanye, who was defending my best friend, Beyoncé.",
+      "correctSeries": "The good place",
+      "character": "Tahani Al-Jamil",
+      "options": [
+        "Ryan Howard",
+        "Oscar Martinez",
+        "Emperor Lrrr",
+        "Tahani Al-Jamil"
+      ]
+    },
+    {
+      "id": 245,
+      "text": "I used what I call the 'duke rule' because duke is both minimum-acceptable university and rank of nobility.",
+      "correctSeries": "The good place",
+      "character": "Tahani Al-Jamil",
+      "options": [
+        "Gabe Lewis",
+        "Claire",
+        "Jim Halpert",
+        "Tahani Al-Jamil"
+      ]
+    },
+    {
+      "id": 246,
+      "text": "Do you know what a dream is? A dream is what keeps you going in a job you hate.",
+      "correctSeries": "The marvelous Mrs. Maisel",
+      "character": "Joel Maisel",
+      "options": [
+        "Joel Maisel",
+        "Judge",
+        "Rosa Diaz",
+        "Fleabag"
+      ]
+    },
+    {
+      "id": 247,
+      "text": "I don’t trust soup. It tells you it’s food but you eat it and you’re never full. Feels like a scam.",
+      "correctSeries": "The marvelous Mrs. Maisel",
+      "character": "Joel Maisel",
+      "options": [
+        "Joel Maisel",
+        "Jake Peralta",
+        "Captain Holt",
+        "Greg"
+      ]
+    },
+    {
+      "id": 248,
+      "text": "Why do women have to pretend to be something that they’re not? Why do we have to pretend to be stupid when we’re not stupid? Why do we have to pretend to be helpless when we’re not helpless? Why do we have to pretend to be sorry when we have nothing to be sorry about? Why do we have to pretend we’re not hungry when we’re hungry?",
+      "correctSeries": "The marvelous Mrs. Maisel",
+      "character": "Midge Maisel",
+      "options": [
+        "Midge Maisel",
+        "Creed Bratton",
+        "Jason Mendoza",
+        "Jim Halpert"
+      ]
+    },
+    {
+      "id": 249,
+      "text": "Bald men can be attractive—with the right hat.",
+      "correctSeries": "The marvelous Mrs. Maisel",
+      "character": "Midge Maisel",
+      "options": [
+        "Joey Tribbiani",
+        "Creed Bratton",
+        "Midge Maisel",
+        "Jason Mendoza"
+      ]
+    },
+    {
+      "id": 250,
+      "text": "It’s downtown. If you have underwear on, you’re overdressed.",
+      "correctSeries": "The marvelous Mrs. Maisel",
+      "character": "Midge Maisel",
+      "options": [
+        "Midge Maisel",
+        "Burt Macklin",
+        "Dwight Schrute",
+        "The priest"
+      ]
+    },
+    {
+      "id": 251,
+      "text": "Comedy is fueled by oppression, by the lack of power, by sadness and disappointment, by abandonment and humiliation. Now, who the hell does that describe more than women? Judging by those standards, only women should be funny.",
+      "correctSeries": "The marvelous Mrs. Maisel",
+      "character": "Midge Maisel",
+      "options": [
+        "Sokka",
+        "Midge Maisel",
+        "Nandor the Relentless",
+        "Prison Mike"
+      ]
+    },
+    {
+      "id": 252,
+      "text": "Revenge. I want it. Oh, do I want it. I need it. I crave it. I am completely consumed by the need for it. Revenge.",
+      "correctSeries": "The marvelous Mrs. Maisel",
+      "character": "Midge Maisel",
+      "options": [
+        "Johnny Rose",
+        "Bender Rodriguez",
+        "Phyllis Vance",
+        "Midge Maisel"
+      ]
+    },
+    {
+      "id": 253,
+      "text": "I’m tired of people mocking me for thinking about how a dress works in different situations.",
+      "correctSeries": "The marvelous Mrs. Maisel",
+      "character": "Midge Maisel",
+      "options": [
+        "Rachel Green",
+        "Midge Maisel",
+        "Dale Cooper",
+        "Colin Robinson"
+      ]
+    },
+    {
+      "id": 254,
+      "text": "Sometimes the clothes at Gap Kids are too flashy, so I’m forced to go to the American Girl store and order clothes for large colonial dolls.",
+      "correctSeries": "The Office",
+      "character": "Angela Martin",
+      "options": [
+        "Angela Martin",
+        "Craig Middlebrooks",
+        "Ross Geller",
+        "Professor Hubert J. Farnsworth"
+      ]
+    },
+    {
+      "id": 255,
+      "text": "Pooping is raining from the ceilings. Poop!",
+      "correctSeries": "The Office",
+      "character": "Angela Martin",
+      "options": [
+        "Chris Treager",
+        "April Ludgate",
+        "Angela Martin",
+        "Orla McCool"
+      ]
+    },
+    {
+      "id": 256,
+      "text": "Oh, you're paying too much for worms, man. Who's your worm guy?",
+      "correctSeries": "The Office",
+      "character": "Creed Bratton",
+      "options": [
+        "Creed Bratton",
+        "Shawn",
+        "Sister Michael",
+        "Erin Quinn"
+      ]
+    },
+    {
+      "id": 257,
+      "text": "I wanna do a cartwheel. But real casual-like. Not enough to make a big deal out of it, but I know everyone saw it. One stunning, gorgeous cartwheel.",
+      "correctSeries": "The Office",
+      "character": "Creed Bratton",
+      "options": [
+        "Chandler Bing",
+        "Eleanor Shellstrop",
+        "Creed Bratton",
+        "Burt Macklin"
+      ]
+    },
+    {
+      "id": 258,
+      "text": "I am fast. To give you a reference point, I'm somewhere between a snake and a mongoose. And a panther.",
+      "correctSeries": "The Office",
+      "character": "Dwight Schrute",
+      "options": [
+        "Martin",
+        "Dwight Schrute",
+        "Moira Rose",
+        "Ann Perkins"
+      ]
+    },
+    {
+      "id": 259,
+      "text": "The *** have their own traditions. We usually marry standing in our own graves. Makes the funerals very romantic, but the weddings are a bleak affair.",
+      "correctSeries": "The Office",
+      "character": "Dwight Schrute",
+      "options": [
+        "Boo",
+        "April Ludgate",
+        "Dwight Schrute",
+        "Dale Cooper"
+      ]
+    },
+    {
+      "id": 260,
+      "text": "There are too many people on this earth. We need a new plague.",
+      "correctSeries": "The Office",
+      "character": "Dwight Schrute",
+      "options": [
+        "Dwight Schrute",
+        "Harry",
+        "Amy Santiago",
+        "Tinny Tim"
+      ]
+    },
+    {
+      "id": 261,
+      "text": "When I die, I wanna be frozen. And if they have to freeze me in pieces, so be it. I will wake up stronger than ever because I will have used that time to figure out exactly why I died and what moves I could have used to defend myself better now that I know what hold he had me in.",
+      "correctSeries": "The Office",
+      "character": "Dwight Schrute",
+      "options": [
+        "Gina Linetti",
+        "Michelle Mallon",
+        "Dr. John A. Zoidberg",
+        "Dwight Schrute"
+      ]
+    },
+    {
+      "id": 262,
+      "text": "Today smoking is gonna save lives.",
+      "correctSeries": "The Office",
+      "character": "Dwight Schrute",
+      "options": [
+        "Wirt",
+        "Phoebe Buffay",
+        "Dwight Schrute",
+        "Mike Hannigan"
+      ]
+    },
+    {
+      "id": 263,
+      "text": "Shut up about the sun! Shut up about the sun!",
+      "correctSeries": "The Office",
+      "character": "Gabe Lewis",
+      "options": [
+        "Fleabag",
+        "Bender Rodriguez",
+        "Ross Geller",
+        "Gabe Lewis"
+      ]
+    },
+    {
+      "id": 264,
+      "text": "Bears. Beets. Battlestar Gallactica.",
+      "correctSeries": "The Office",
+      "character": "Jim Halpert",
+      "options": [
+        "Jim Halpert",
+        "David Rose",
+        "Sister Michael",
+        "Burt Macklin"
+      ]
+    },
+    {
+      "id": 265,
+      "text": "*** is the most complicated man I've ever met. I mean...who says exactly what they’re thinking? What kind of a game is that?",
+      "correctSeries": "The Office",
+      "character": "Kelly Kapoor",
+      "options": [
+        "Kelly Kapoor",
+        "The log lady",
+        "Katara",
+        "Erin Quinn"
+      ]
+    },
+    {
+      "id": 266,
+      "text": "I don’t talk trash, I talk smack. They’re totally different. Trash talk is hypothetical, like: 'Your mom is so fat she can eat the internet.' But smack talk is happening like right now. Like: 'You’re ugly and I know it for a fact ’cause I got the evidence right there.'",
+      "correctSeries": "The Office",
+      "character": "Kelly Kapoor",
+      "options": [
+        "Monica Geller",
+        "Kelly Kapoor",
+        "Captain Zapp Brannigan",
+        "Rachel Green"
+      ]
+    },
+    {
+      "id": 267,
+      "text": "I talk a lot, so I’ve learned to tune myself out.",
+      "correctSeries": "The Office",
+      "character": "Kelly Kapoor",
+      "options": [
+        "Kelly Kapoor",
+        "Jason Mendoza",
+        "Bender Rodriguez",
+        "Charles Boyle"
+      ]
+    },
+    {
+      "id": 268,
+      "text": "Sometimes I get so bored I just want to scream, and then sometimes I actually do scream. I just sort of feel out what the situation calls for.",
+      "correctSeries": "The Office",
+      "character": "Kelly Kapoor",
+      "options": [
+        "Charles Boyle",
+        "Monica Geller",
+        "Kelly Kapoor",
+        "Captain Holt"
+      ]
+    },
+    {
+      "id": 269,
+      "text": "I just want to lie on the beach and eat hot dogs. That’s all I’ve ever wanted.",
+      "correctSeries": "The Office",
+      "character": "Kevin Malone",
+      "options": [
+        "Amy Wong",
+        "Tom Haverford",
+        "Ann Perkins",
+        "Kevin Malone"
+      ]
+    },
+    {
+      "id": 270,
+      "text": "I got six numbers. One more and it would have been a complete phone number.",
+      "correctSeries": "The Office",
+      "character": "Kevin Malone",
+      "options": [
+        "Craig Middlebrooks",
+        "Joey Tribbiani",
+        "Midge Maisel",
+        "Kevin Malone"
+      ]
+    },
+    {
+      "id": 271,
+      "text": "Why waste time use lot word when few word do trick?",
+      "correctSeries": "The Office",
+      "character": "Kevin Malone",
+      "options": [
+        "Random Pawnee citizen",
+        "Derek",
+        "Jake Peralta",
+        "Kevin Malone"
+      ]
+    },
+    {
+      "id": 272,
+      "text": "Could you mean a vagina? Because if you do, I want that covered.",
+      "correctSeries": "The Office",
+      "character": "Meredith Palmer",
+      "options": [
+        "Meredith Palmer",
+        "Sokka",
+        "Tahani Al-Jamil",
+        "Janice"
+      ]
+    },
+    {
+      "id": 273,
+      "text": "Uh...nope. Nope. This isn't the surprise. It's surprising because you didn't expect it, but you will...you'll know it when you see it.",
+      "correctSeries": "The Office",
+      "character": "Michael Scott",
+      "options": [
+        "Michael",
+        "Michael Scott",
+        "Shawn",
+        "Azula"
+      ]
+    },
+    {
+      "id": 274,
+      "text": "Would I rather be feared or loved? Easy. Both. I want people to be afraid of how much they love me.",
+      "correctSeries": "The Office",
+      "character": "Michael Scott",
+      "options": [
+        "Moira Rose",
+        "Michael Scott",
+        "Tinny Tim",
+        "Sister Michael"
+      ]
+    },
+    {
+      "id": 275,
+      "text": "Why are you the way that you are?",
+      "correctSeries": "The Office",
+      "character": "Michael Scott",
+      "options": [
+        "The Baron",
+        "Michael Scott",
+        "Laszlo Cravensworth",
+        "Philip J. Fry"
+      ]
+    },
+    {
+      "id": 276,
+      "text": "I love inside jokes. I’d love to be a part of one someday.",
+      "correctSeries": "The Office",
+      "character": "Michael Scott",
+      "options": [
+        "Chris Treager",
+        "Michael Scott",
+        "Boo",
+        "Amy Wong"
+      ]
+    },
+    {
+      "id": 277,
+      "text": "Guess what, I have flaws. What are they? Oh, I don’t know. I sing in the shower. Sometimes I spend too much time volunteering. Occasionally I’ll hit somebody with my car. So sue me.",
+      "correctSeries": "The Office",
+      "character": "Michael Scott",
+      "options": [
+        "Tom Haverford",
+        "Janice",
+        "Jean-Ralphio Saperstein",
+        "Michael Scott"
+      ]
+    },
+    {
+      "id": 278,
+      "text": "Do I need to be liked? Absolutely not. I like to be liked. I enjoy being liked. I have to be liked, but it’s not like this compulsive need to be liked, like my need to be praised.",
+      "correctSeries": "The Office",
+      "character": "Michael Scott",
+      "options": [
+        "Michael Scott",
+        "Rosa Diaz",
+        "Jake Peralta",
+        "Fleabag"
+      ]
+    },
+    {
+      "id": 279,
+      "text": "I'm not superstitious, but I'm a little stitious.",
+      "correctSeries": "The Office",
+      "character": "Michael Scott",
+      "options": [
+        "Ann Perkins",
+        "Michael Scott",
+        "Alexis Rose",
+        "Laszlo Cravensworth"
+      ]
+    },
+    {
+      "id": 280,
+      "text": "I am running away from my responsibilities. And it feels good.",
+      "correctSeries": "The Office",
+      "character": "Michael Scott",
+      "options": [
+        "Donna Meagle",
+        "Wirt",
+        "Chris Treager",
+        "Michael Scott"
+      ]
+    },
+    {
+      "id": 281,
+      "text": "My philosophy is basically this, and this is something I live by, and always have, and always will. Don't ever, for any reason, do anything to anyone, for any reason, no matter what, no matter where, or who, or who you're with or...or where you are going, or where you have been, ever, for any reason whatsoever.",
+      "correctSeries": "The Office",
+      "character": "Michael Scott",
+      "options": [
+        "Claire",
+        "Stevie",
+        "Michael Scott",
+        "Janice"
+      ]
+    },
+    {
+      "id": 282,
+      "text": "Sometimes I’ll start a sentence and I don’t even know where it’s going. I just hope I find it along the way, like an improv conversation....an improversation.",
+      "correctSeries": "The Office",
+      "character": "Michael Scott",
+      "options": [
+        "Harry",
+        "Michael Scott",
+        "Chandler Bing",
+        "Sergeant Terry Jeffords"
+      ]
+    },
+    {
+      "id": 283,
+      "text": "And I knew exactly what to do. But in a much more real sense, I had no idea what to do.",
+      "correctSeries": "The Office",
+      "character": "Michael Scott",
+      "options": [
+        "Sokka",
+        "Michael Scott",
+        "Ron Swanson",
+        "Tinny Tim"
+      ]
+    },
+    {
+      "id": 284,
+      "text": "I am Beyoncé, always.",
+      "correctSeries": "The Office",
+      "character": "Michael Scott",
+      "options": [
+        "David Rose",
+        "The Baron",
+        "Michael Scott",
+        "Stevie"
+      ]
+    },
+    {
+      "id": 285,
+      "text": "The real crime, I think, was the beard.",
+      "correctSeries": "The Office",
+      "character": "Oscar Martinez",
+      "options": [
+        "Amy Wong",
+        "Oscar Martinez",
+        "Jean-Ralphio Saperstein",
+        "Philip J. Fry"
+      ]
+    },
+    {
+      "id": 286,
+      "text": "No, no... 'cause then the ice melts and it's, like, ~second drink~.",
+      "correctSeries": "The Office",
+      "character": "Pam Beesly",
+      "options": [
+        "Pam Beesly",
+        "Katara",
+        "Sokka",
+        "Wirt"
+      ]
+    },
+    {
+      "id": 287,
+      "text": "I feel God in this Chili's tonight.",
+      "correctSeries": "The Office",
+      "character": "Pam Beesly",
+      "options": [
+        "Gina Linetti",
+        "Charles Boyle",
+        "Pam Beesly",
+        "Donna Meagle"
+      ]
+    },
+    {
+      "id": 288,
+      "text": "When you're a kid, you assume your parents are soulmates. My kids are going to be right about that.",
+      "correctSeries": "The Office",
+      "character": "Pam Beesly",
+      "options": [
+        "Pam Beesly",
+        "David Rose",
+        "Guillermo",
+        "Cabbages merchant"
+      ]
+    },
+    {
+      "id": 289,
+      "text": "They're the same picture.",
+      "correctSeries": "The Office",
+      "character": "Pam Beesly",
+      "options": [
+        "Johnny Rose",
+        "Pam Beesly",
+        "Dale Cooper",
+        "Phoebe Buffay"
+      ]
+    },
+    {
+      "id": 290,
+      "text": "I wonder what people like about me. Probably my jugs.",
+      "correctSeries": "The Office",
+      "character": "Phyllis Vance",
+      "options": [
+        "Phyllis Vance",
+        "God",
+        "Andy Dwyer",
+        "Amy Wong"
+      ]
+    },
+    {
+      "id": 291,
+      "text": "Close your mouth, sweetie. You look like a trout.",
+      "correctSeries": "The Office",
+      "character": "Phyllis Vance",
+      "options": [
+        "April Ludgate",
+        "Phyllis Vance",
+        "Giant",
+        "Dale Cooper"
+      ]
+    },
+    {
+      "id": 292,
+      "text": "As a person who buys a lot of erotic cakes, it just feels good to be represented on one.",
+      "correctSeries": "The Office",
+      "character": "Phyllis Vance",
+      "options": [
+        "Duke Silver",
+        "Phyllis Vance",
+        "Derek",
+        "The priest"
+      ]
+    },
+    {
+      "id": 293,
+      "text": "We have a gym at home. It’s called the bedroom.",
+      "correctSeries": "The Office",
+      "character": "Phyllis Vance",
+      "options": [
+        "Phyllis Vance",
+        "Sergeant Terry Jeffords",
+        "Bender Rodriguez",
+        "Michael"
+      ]
+    },
+    {
+      "id": 294,
+      "text": "The worst thing about prison was the... was the Dementors. They... were flying all over the place, and they were scary. And they'd come down, and they'd suck the soul out of your body, and it hurt!",
+      "correctSeries": "The Office",
+      "character": "Prison Mike",
+      "options": [
+        "Chris Treager",
+        "Joey Tribbiani",
+        "The log lady",
+        "Prison Mike"
+      ]
+    },
+    {
+      "id": 295,
+      "text": "I stole. And I robbed. And I kidnapped... the... president's son. And held him for ransom.",
+      "correctSeries": "The Office",
+      "character": "Prison Mike",
+      "options": [
+        "Jake Peralta",
+        "Alexis Rose",
+        "Prison Mike",
+        "Martin"
+      ]
+    },
+    {
+      "id": 296,
+      "text": "If I had to, I could clean out my desk in five seconds, and nobody would ever know that I’d ever been here. And I’d forget, too.",
+      "correctSeries": "The Office",
+      "character": "Ryan Howard",
+      "options": [
+        "Cabbages merchant",
+        "Johnny Rose",
+        "Chris Treager",
+        "Ryan Howard"
+      ]
+    },
+    {
+      "id": 297,
+      "text": "Boy have you done lost your mind, 'cause I'll help you find it!",
+      "correctSeries": "The Office",
+      "character": "Stanley Hudson",
+      "options": [
+        "Bender Rodriguez",
+        "Leslie Knope",
+        "Stanley Hudson",
+        "Colin Robinson"
+      ]
+    },
+    {
+      "id": 298,
+      "text": "I wake up every morning in a bed that’s too small, drive my daughter to a school that’s too expensive, and then I go to work to a job for which I get paid too little. But on pretzel day? Well, I like pretzel day.",
+      "correctSeries": "The Office",
+      "character": "Stanley Hudson",
+      "options": [
+        "Stanley Hudson",
+        "Ron Swanson",
+        "Emperor Lrrr",
+        "Phoebe Buffay"
+      ]
+    },
+    {
+      "id": 299,
+      "text": "If I don't have some cake soon, I might die.",
+      "correctSeries": "The Office",
+      "character": "Stanley Hudson",
+      "options": [
+        "Stanley Hudson",
+        "Patrick",
+        "Orla McCool",
+        "Tinny Tim"
+      ]
+    },
+    {
+      "id": 300,
+      "text": "Life is short. Drive fast and leave a sexy corpse. That’s one of my mottos.",
+      "correctSeries": "The Office",
+      "character": "Stanley Hudson",
+      "options": [
+        "Chris Treager",
+        "Burt Macklin",
+        "Turanga Leela",
+        "Stanley Hudson"
+      ]
+    },
+    {
+      "id": 301,
+      "text": "I have no idea where this will lead us, but I have a definite feeling it will be a place both wonderful and strange.",
+      "correctSeries": "Twin Peaks",
+      "character": "Dale Cooper",
+      "options": [
+        "Stevie",
+        "Ben Wyatt",
+        "Tinny Tim",
+        "Dale Cooper"
+      ]
+    },
+    {
+      "id": 302,
+      "text": "Every day, once a day, give yourself a present. Don't plan it. Don't wait for it. Just let it happen. It could be a new shirt at the men's store, a catnap in your office chair, or two cups of good, hot black coffee.",
+      "correctSeries": "Twin Peaks",
+      "character": "Dale Cooper",
+      "options": [
+        "Sister Michael",
+        "Dale Cooper",
+        "David Rose",
+        "Kelly Kapoor"
+      ]
+    },
+    {
+      "id": 303,
+      "text": "Damn fine coffee!",
+      "correctSeries": "Twin Peaks",
+      "character": "Dale Cooper",
+      "options": [
+        "Chris Treager",
+        "Dale Cooper",
+        "Oscar Martinez",
+        "Turanga Leela"
+      ]
+    },
+    {
+      "id": 304,
+      "text": "The owls are not what they seem.",
+      "correctSeries": "Twin Peaks",
+      "character": "Giant",
+      "options": [
+        "Oscar Martinez",
+        "Emperor Lrrr",
+        "Burt Macklin",
+        "Giant"
+      ]
+    },
+    {
+      "id": 305,
+      "text": "One day my log will have something to say about this.",
+      "correctSeries": "Twin Peaks",
+      "character": "The log lady",
+      "options": [
+        "The log lady",
+        "Burt Macklin",
+        "Fleabag",
+        "Johnny Rose"
+      ]
+    },
+    {
+      "id": 306,
+      "text": "My log saw something that night.",
+      "correctSeries": "Twin Peaks",
+      "character": "The log lady",
+      "options": [
+        "The log lady",
+        "Shawn",
+        "Jake Peralta",
+        "David Rose"
+      ]
+    },
+    {
+      "id": 307,
+      "text": "One of the best ways to drain people's energy is via the internet.",
+      "correctSeries": "What we do in the shadows",
+      "character": "Colin Robinson",
+      "options": [
+        "Colin Robinson",
+        "Orla McCool",
+        "Kelly Kapoor",
+        "Giant"
+      ]
+    },
+    {
+      "id": 308,
+      "text": "Starting tomorrow, ***'s new motto is, 'Young, dumb, and full of cum.'",
+      "correctSeries": "What we do in the shadows",
+      "character": "Colin Robinson",
+      "options": [
+        "Monica Geller",
+        "Colin Robinson",
+        "Jim Halpert",
+        "Stevie"
+      ]
+    },
+    {
+      "id": 309,
+      "text": "I'll be honest with you. My lookalike is kind of giving me a chub.",
+      "correctSeries": "What we do in the shadows",
+      "character": "Colin Robinson",
+      "options": [
+        "Dr. John A. Zoidberg",
+        "Colin Robinson",
+        "Alexis Rose",
+        "Stevie"
+      ]
+    },
+    {
+      "id": 310,
+      "text": "I don't live to drain, I drain to live.",
+      "correctSeries": "What we do in the shadows",
+      "character": "Colin Robinson",
+      "options": [
+        "Meredith Palmer",
+        "Ross Geller",
+        "Colin Robinson",
+        "Kelly Kapoor"
+      ]
+    },
+    {
+      "id": 311,
+      "text": "It says I am 100% white.",
+      "correctSeries": "What we do in the shadows",
+      "character": "Colin Robinson",
+      "options": [
+        "The priest",
+        "Tinny Tim",
+        "Colin Robinson",
+        "Amy Santiago"
+      ]
+    },
+    {
+      "id": 312,
+      "text": "Gizmo, get the dildos. Gizmo, try out the dildos. Hmm, how are the dildos? They're fine.",
+      "correctSeries": "What we do in the shadows",
+      "character": "Guillermo",
+      "options": [
+        "Joel Maisel",
+        "Derek",
+        "Guillermo",
+        "Jason Mendoza"
+      ]
+    },
+    {
+      "id": 313,
+      "text": "I'm not going to do this if your man's pissing on the wall.",
+      "correctSeries": "What we do in the shadows",
+      "character": "Laszlo Cravensworth",
+      "options": [
+        "Laszlo Cravensworth",
+        "Rachel Green",
+        "Oscar Martinez",
+        "Ben Wyatt"
+      ]
+    },
+    {
+      "id": 314,
+      "text": "Listen, I don't know about you, but I'm very much in the mood for some sexual intercourse.",
+      "correctSeries": "What we do in the shadows",
+      "character": "Laszlo Cravensworth",
+      "options": [
+        "Burt Macklin",
+        "Sergeant Terry Jeffords",
+        "Laszlo Cravensworth",
+        "Tom Haverford"
+      ]
+    },
+    {
+      "id": 315,
+      "text": "What kind of goat sorcery is this?",
+      "correctSeries": "What we do in the shadows",
+      "character": "Laszlo Cravensworth",
+      "options": [
+        "Laszlo Cravensworth",
+        "Philip J. Fry",
+        "Meredith Palmer",
+        "April Ludgate"
+      ]
+    },
+    {
+      "id": 316,
+      "text": "I have recently rediscovered my love for topiary sculpture: the art of bush manipulation.",
+      "correctSeries": "What we do in the shadows",
+      "character": "Laszlo Cravensworth",
+      "options": [
+        "Amy Wong",
+        "Rachel Green",
+        "Sister Michael",
+        "Laszlo Cravensworth"
+      ]
+    },
+    {
+      "id": 317,
+      "text": "I cut loose to Pennsylvania, because it sounded like Transylvania. We all know that sounds cool.",
+      "correctSeries": "What we do in the shadows",
+      "character": "Laszlo Cravensworth",
+      "options": [
+        "Laszlo Cravensworth",
+        "Michelle Mallon",
+        "Dr. John A. Zoidberg",
+        "Oscar Martinez"
+      ]
+    },
+    {
+      "id": 318,
+      "text": "I infiltrated the township posing as your average American Yankee Doodle Dandy.",
+      "correctSeries": "What we do in the shadows",
+      "character": "Laszlo Cravensworth",
+      "options": [
+        "Laszlo Cravensworth",
+        "Emperor Lrrr",
+        "Derek",
+        "Donna Meagle"
+      ]
+    },
+    {
+      "id": 319,
+      "text": "I now go by the name of Daytona, Jackie Daytona.",
+      "correctSeries": "What we do in the shadows",
+      "character": "Laszlo Cravensworth",
+      "options": [
+        "Alexis Rose",
+        "Jean-Ralphio Saperstein",
+        "Turanga Leela",
+        "Laszlo Cravensworth"
+      ]
+    },
+    {
+      "id": 320,
+      "text": "You really are the most devious bastard in NeWw YoOrk city",
+      "correctSeries": "What we do in the shadows",
+      "character": "Laszlo Cravensworth",
+      "options": [
+        "Laszlo Cravensworth",
+        "Derek",
+        "Harry",
+        "The priest"
+      ]
+    },
+    {
+      "id": 321,
+      "text": "This is the way we talk in Tucson Arizonia.",
+      "correctSeries": "What we do in the shadows",
+      "character": "Laszlo Cravensworth",
+      "options": [
+        "Laszlo Cravensworth",
+        "Janice",
+        "Leslie Knope",
+        "Michael"
+      ]
+    },
+    {
+      "id": 322,
+      "text": "We can poison the humans' milks with witch's piss.",
+      "correctSeries": "What we do in the shadows",
+      "character": "Nadja Demetriou",
+      "options": [
+        "God",
+        "Nadja Demetriou",
+        "Wirt",
+        "Duke Silver"
+      ]
+    },
+    {
+      "id": 323,
+      "text": "Has living in America made you a big wet pussy?",
+      "correctSeries": "What we do in the shadows",
+      "character": "Nadja Demetriou",
+      "options": [
+        "Leslie Knope",
+        "Andy Dwyer",
+        "David Rose",
+        "Nadja Demetriou"
+      ]
+    },
+    {
+      "id": 324,
+      "text": "Pablo Picasso. More like Pablo Picasshole.",
+      "correctSeries": "What we do in the shadows",
+      "character": "Nadja Demetriou",
+      "options": [
+        "Johnny Rose",
+        "Nadja Demetriou",
+        "April Ludgate",
+        "Donna Meagle"
+      ]
+    },
+    {
+      "id": 325,
+      "text": "Be strong, sweet little one. Someday they will all be dead and you will do a shit on all of their graves.",
+      "correctSeries": "What we do in the shadows",
+      "character": "Nadja Demetriou",
+      "options": [
+        "Nadja Demetriou",
+        "Phoebe Buffay",
+        "Hermes Conrad",
+        "Prison Mike"
+      ]
+    },
+    {
+      "id": 326,
+      "text": "Do you remember that first time we made love? It was so passionate, I accidentally cut off your head.",
+      "correctSeries": "What we do in the shadows",
+      "character": "Nadja Demetriou",
+      "options": [
+        "Michelle Mallon",
+        "Katara",
+        "Nadja Demetriou",
+        "Alexis Rose"
+      ]
+    },
+    {
+      "id": 327,
+      "text": "It's a big, bloody stupid hat with a big, bloody stupid curse on it, and every time you wear it, something bloody stupid terrible happens!",
+      "correctSeries": "What we do in the shadows",
+      "character": "Nadja Demetriou",
+      "options": [
+        "Joey Tribbiani",
+        "Nadja Demetriou",
+        "Judge",
+        "Derek"
+      ]
+    },
+    {
+      "id": 328,
+      "text": "No, I know what you're bloody like! If you eat the mean one, you're gonna be mean all evening!",
+      "correctSeries": "What we do in the shadows",
+      "character": "Nadja Demetriou",
+      "options": [
+        "Nadja Demetriou",
+        "Michael Scott",
+        "The priest",
+        "Eleanor Shellstrop"
+      ]
+    },
+    {
+      "id": 329,
+      "text": "I am just a stupid human man. Oh, ouch, ouch, my balls. I love to drink beer.",
+      "correctSeries": "What we do in the shadows",
+      "character": "Nadja Demetriou",
+      "options": [
+        "Jean-Ralphio Saperstein",
+        "Nadja Demetriou",
+        "Alexis Rose",
+        "Harry"
+      ]
+    },
+    {
+      "id": 330,
+      "text": "You are supposed to support me when I want to murder someone!",
+      "correctSeries": "What we do in the shadows",
+      "character": "Nadja Demetriou",
+      "options": [
+        "Claire",
+        "Amy Wong",
+        "Random Pawnee citizen",
+        "Nadja Demetriou"
+      ]
+    },
+    {
+      "id": 331,
+      "text": "We were so poor, we used to use donkey dung for fuel, and when the donkey dung ran out, we would have to burn the donkey.",
+      "correctSeries": "What we do in the shadows",
+      "character": "Nadja Demetriou",
+      "options": [
+        "Judge",
+        "Kelly Kapoor",
+        "Nadja Demetriou",
+        "Alexis Rose"
+      ]
+    },
+    {
+      "id": 332,
+      "text": "You are all such strong, beautiful, vicious, vibrant women. How did you all end up married to such boiled potatoes?",
+      "correctSeries": "What we do in the shadows",
+      "character": "Nadja Demetriou",
+      "options": [
+        "Sergeant Terry Jeffords",
+        "April Ludgate",
+        "Nadja Demetriou",
+        "Monica Geller"
+      ]
+    },
+    {
+      "id": 333,
+      "text": "Well, how am I going to eat if I don't prey on people, dummy?",
+      "correctSeries": "What we do in the shadows",
+      "character": "Nandor the Relentless",
+      "options": [
+        "Andy Dwyer",
+        "Alexis Rose",
+        "Michael Scott",
+        "Nandor the Relentless"
+      ]
+    },
+    {
+      "id": 334,
+      "text": "Arise! Arise! What is 'arise' again? Control, alt, seven?",
+      "correctSeries": "What we do in the shadows",
+      "character": "Nandor the Relentless",
+      "options": [
+        "Patrick",
+        "Gina Linetti",
+        "Pam Beesly",
+        "Nandor the Relentless"
+      ]
+    },
+    {
+      "id": 335,
+      "text": "I was a very ferocious soldier in the Ottoman Empire. Which meant a lot of killing, a lot of pillaging. People would say, 'Please don't pillage me!' And I would say, 'No, I'm pillaging everyone, you included.'",
+      "correctSeries": "What we do in the shadows",
+      "character": "Nandor the Relentless",
+      "options": [
+        "Midge Maisel",
+        "Nandor the Relentless",
+        "Gina Linetti",
+        "Judge"
+      ]
+    },
+    {
+      "id": 336,
+      "text": "If I find I'm in a situation where an idiot is complaining to me, you can either kill them or you can pretend to listen to them.",
+      "correctSeries": "What we do in the shadows",
+      "character": "Nandor the Relentless",
+      "options": [
+        "Professor Hubert J. Farnsworth",
+        "Nandor the Relentless",
+        "Michelle Mallon",
+        "Eleanor Shellstrop"
+      ]
+    },
+    {
+      "id": 337,
+      "text": "Creepy paper. Creepy paper. Creepy-oh! Multipack!",
+      "correctSeries": "What we do in the shadows",
+      "character": "Nandor the Relentless",
+      "options": [
+        "Oscar Martinez",
+        "Nandor the Relentless",
+        "The log lady",
+        "Michael"
+      ]
+    },
+    {
+      "id": 338,
+      "text": "It seems that, uh, government workers are immune to hypnotism. It's like their souls are dead or something.",
+      "correctSeries": "What we do in the shadows",
+      "character": "Nandor the Relentless",
+      "options": [
+        "Nandor the Relentless",
+        "Random Pawnee citizen",
+        "Dale Cooper",
+        "Professor Hubert J. Farnsworth"
+      ]
+    },
+    {
+      "id": 339,
+      "text": "We drunk the blood of some people, but the people were on drugs, and now I'm a wizard.",
+      "correctSeries": "What we do in the shadows",
+      "character": "Nandor the Relentless",
+      "options": [
+        "Rachel Green",
+        "Michael Scott",
+        "Emperor Lrrr",
+        "Nandor the Relentless"
+      ]
+    },
+    {
+      "id": 340,
+      "text": "You people are as much fun as the plague. Remember the plague? And how much fun it was? That's this.",
+      "correctSeries": "What we do in the shadows",
+      "character": "The Baron",
+      "options": [
+        "Andy Dwyer",
+        "Fleabag",
+        "The Baron",
+        "Derek"
+      ]
+    },
+    {
+      "id": 341,
+      "text": "We sent ravens. We sent 500 RAVENS! I'm shocked and appalled that you didn't raven us back.",
+      "correctSeries": "What we do in the shadows",
+      "character": "The Guide",
+      "options": [
+        "Kelly Kapoor",
+        "The Guide",
+        "Donna Meagle",
+        "Chris Treager"
+      ]
+    },
+    {
+      "id": 342,
+      "text": "That's above my paygrade.",
+      "correctSeries": "What we do in the shadows",
+      "character": "The Guide",
+      "options": [
+        "Charles Boyle",
+        "Chris Treager",
+        "The Guide",
+        "Jason Mendoza"
+      ]
     }
   ],
   "series": [
     {
-      "name": "The Office",
-      "totalQuotes": 5,
-      "characters": ["Michael Scott", "Dwight Schrute", "Jim Halpert", "Pam Beesly"]
+      "name": "Avatar: The last airbender",
+      "totalQuotes": 14,
+      "characters": [
+        "Aang",
+        "Azula",
+        "Cabbages merchant",
+        "Iroh",
+        "Katara",
+        "Sokka"
+      ],
+      "seasons": []
+    },
+    {
+      "name": "Brooklyn nine-nine",
+      "totalQuotes": 26,
+      "characters": [
+        "Amy Santiago",
+        "Captain Holt",
+        "Charles Boyle",
+        "Gina Linetti",
+        "Jake Peralta",
+        "Rosa Diaz",
+        "Sergeant Terry Jeffords"
+      ],
+      "seasons": []
+    },
+    {
+      "name": "Derry Girls",
+      "totalQuotes": 13,
+      "characters": [
+        "Erin Quinn",
+        "Michelle Mallon",
+        "Orla McCool",
+        "Sister Michael"
+      ],
+      "seasons": []
+    },
+    {
+      "name": "Fleabag",
+      "totalQuotes": 20,
+      "characters": [
+        "Boo",
+        "Claire",
+        "Fleabag",
+        "Harry",
+        "Martin",
+        "The priest"
+      ],
+      "seasons": []
     },
     {
       "name": "Friends",
-      "totalQuotes": 5,
-      "characters": ["Joey Tribbiani", "Ross Geller", "Chandler Bing", "Phoebe Buffay"]
+      "totalQuotes": 58,
+      "characters": [
+        "Chandler Bing",
+        "Janice",
+        "Joey Tribbiani",
+        "Mike Hannigan",
+        "Monica Geller",
+        "Phoebe Buffay",
+        "Rachel Green",
+        "Ross Geller"
+      ],
+      "seasons": []
+    },
+    {
+      "name": "Futurama",
+      "totalQuotes": 23,
+      "characters": [
+        "Amy Wong",
+        "Bender Rodriguez",
+        "Captain Zapp Brannigan",
+        "Dr. John A. Zoidberg",
+        "Emperor Lrrr",
+        "God",
+        "Hermes Conrad",
+        "Philip J. Fry",
+        "Professor Hubert J. Farnsworth",
+        "Tinny Tim",
+        "Turanga Leela"
+      ],
+      "seasons": []
+    },
+    {
+      "name": "Over the garden wall",
+      "totalQuotes": 10,
+      "characters": [
+        "Greg",
+        "Wirt"
+      ],
+      "seasons": []
+    },
+    {
+      "name": "Parks and Recreation",
+      "totalQuotes": 38,
+      "characters": [
+        "Andy Dwyer",
+        "Ann Perkins",
+        "April Ludgate",
+        "Ben Wyatt",
+        "Burt Macklin",
+        "Chris Treager",
+        "Craig Middlebrooks",
+        "Donna Meagle",
+        "Duke Silver",
+        "Jean-Ralphio Saperstein",
+        "Leslie Knope",
+        "Random Pawnee citizen",
+        "Ron Swanson",
+        "Tom Haverford"
+      ],
+      "seasons": []
+    },
+    {
+      "name": "Schitt's Creek",
+      "totalQuotes": 24,
+      "characters": [
+        "Alexis Rose",
+        "David Rose",
+        "Johnny Rose",
+        "Moira Rose",
+        "Patrick",
+        "Stevie"
+      ],
+      "seasons": []
+    },
+    {
+      "name": "The Office",
+      "totalQuotes": 47,
+      "characters": [
+        "Angela Martin",
+        "Creed Bratton",
+        "Dwight Schrute",
+        "Gabe Lewis",
+        "Jim Halpert",
+        "Kelly Kapoor",
+        "Kevin Malone",
+        "Meredith Palmer",
+        "Michael Scott",
+        "Oscar Martinez",
+        "Pam Beesly",
+        "Phyllis Vance",
+        "Prison Mike",
+        "Ryan Howard",
+        "Stanley Hudson"
+      ],
+      "seasons": []
+    },
+    {
+      "name": "The good place",
+      "totalQuotes": 19,
+      "characters": [
+        "Derek",
+        "Eleanor Shellstrop",
+        "Jason Mendoza",
+        "Judge",
+        "Michael",
+        "Shawn",
+        "Tahani Al-Jamil"
+      ],
+      "seasons": []
+    },
+    {
+      "name": "The marvelous Mrs. Maisel",
+      "totalQuotes": 8,
+      "characters": [
+        "Joel Maisel",
+        "Midge Maisel"
+      ],
+      "seasons": []
+    },
+    {
+      "name": "Twin Peaks",
+      "totalQuotes": 6,
+      "characters": [
+        "Dale Cooper",
+        "Giant",
+        "The log lady"
+      ],
+      "seasons": []
+    },
+    {
+      "name": "What we do in the shadows",
+      "totalQuotes": 36,
+      "characters": [
+        "Colin Robinson",
+        "Guillermo",
+        "Laszlo Cravensworth",
+        "Nadja Demetriou",
+        "Nandor the Relentless",
+        "The Baron",
+        "The Guide"
+      ],
+      "seasons": []
     }
-  ]
+  ],
+  "metadata": {
+    "totalQuotes": 342,
+    "totalSeries": 14,
+    "totalCharacters": 98
+  }
 }
